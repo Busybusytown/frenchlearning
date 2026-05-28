@@ -1,0 +1,1122 @@
+{
+  "model": "whisper",
+  "model_path": "openai/whisper-small",
+  "split": "test",
+  "wer": 0.934292045407149,
+  "cer": 0.895993423300077,
+  "results": [
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T01_R16\\TR_S36_T01_R16_0000.wav",
+      "hypothesis": "Bonjour, je m'appelle Alain. Je suis studie en échepe de la Foucaulte-Sais. J'habite à Shanghai dans un petit appartement. Aujourd'hui, je parle de moi. J'suis vingt deux ans. Le matin, je me lève",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S36",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T01_R16\\TR_S36_T01_R16_0001.wav",
+      "hypothesis": "à cette heure. Je boine des chauds puis je prends une douche, après je vais en cours. J'ai la croissance de français parce que je peux parler avec des amis. À midi, je mange à la cantine, deux chiens",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S36",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T01_R16\\TR_S36_T01_R16_0002.wav",
+      "hypothesis": "et régumé un pot de poisson. Après midi, j'ai du dire joli. Le soir je rentre à la maison. Je cuisine parfois sinon je prends un plat simple. Quand j'aie du temps, je gude la musique",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S36",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T01_R16\\TR_S36_T01_R16_0003.wav",
+      "hypothesis": "et je marche au parc. Sur les couleurs, le de la rouge, l'alendie, je fais ne le voir",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S36",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T01_R16\\TR_S36_T01_R16_0004.wav",
+      "hypothesis": "Le samedi, je me repose. Je vous progresse. Chaque jour, je répète lentement du tout au haut-jeu. Je fais aussi attention aux mondes avec en, on et in. C'est difficile.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S36",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T01_R16\\TR_S36_T01_R16_0005.wav",
+      "hypothesis": "facile, mais je continue. Merci et à bientôt!",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S36",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T07_R21\\TR_S36_T07_R21_0000.wav",
+      "hypothesis": "Je suis un peu partout dans la ville. Je suis devant une cocompoise, je dois l'air à l'accord mais je ne connais pas les chemins. Je vois une dame que je demande. Excusez-moi? Où est l'accord s'il vous plaît?",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S36",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T07_R21\\TR_S36_T07_R21_0001.wav",
+      "hypothesis": "après, elle reprend la carte et tout toi. Vous allez jusqu'au grand prône puis vous trônez à gauche. Après, vous continuez deux minutes. Vous aller voir qu'elle ne rend pas du moins. Je répète, tout toi!",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S36",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T07_R21\\TR_S36_T07_R21_0002.wav",
+      "hypothesis": "Le pont à gauche fait tout droit. Elle dit oui c'est ça. Elle achoute la carte près dans le grand ordre d'elle. Je marche et je regarde les banaux. Il y a un kikar avec une flèche",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S36",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T07_R21\\TR_S36_T07_R21_0003.wav",
+      "hypothesis": "Je suis content, sur le chemin je bosse de vendre une blanche-ri.",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S36",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T07_R21\\TR_S36_T07_R21_0004.wav",
+      "hypothesis": "Ça sent très bon. Je vois aussi une pharmacie et une banque. Enfin, j'arrive à la carte. Je regarde l'heure il est 10h05. M'entends 1h30. J'y le don.",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S36",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T07_R21\\TR_S36_T07_R21_0005.wav",
+      "hypothesis": "puis je cherche la voix et je prends une boudé de dos. Si je ne comprends pas, je demande encore, vous pouvez vous répéter",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S36",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T10_R10\\TR_S36_T10_R10_0000.wav",
+      "hypothesis": "Aujourd'hui, le temps change. Le montant, il y a de soleil. La midi, le ciel devient guillis. L'après-midi, il pleut un peu. Je prends un bar plus une veste légère en il",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S36",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T10_R10\\TR_S36_T10_R10_0001.wav",
+      "hypothesis": "J'aime quand il fait chaud mais pas trop. J'aime aussi la mer et la blanche. En hiver, je n'aime pas la vent froide. Je préfère rester à la maison avec un déchou. Je mets un pull de chorser.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S36",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T10_R10\\TR_S36_T10_R10_0002.wav",
+      "hypothesis": "Au printemps, le flacque de la saison devient vert. Le sois au chant. En nautant, le feu est dombre. Les goulots sont pêl, jaune, orange, rouge.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S36",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T10_R10\\TR_S36_T10_R10_0003.wav",
+      "hypothesis": "la Médiodie de jouer sur les chéles à matin en voie calcule des chéle-prémidies.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S36",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T10_R10\\TR_S36_T10_R10_0004.wav",
+      "hypothesis": "Il y aura du soleil quelques nuages. Je vais sortir, je vais marcher 30 minutes d'acheter des fruits frais. Le soir, je coûte la rondeur en français. C'est d'une bonne habitude pour comprendre",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S36",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S36_T10_R10\\TR_S36_T10_R10_0005.wav",
+      "hypothesis": "de la langue.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S36",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T01_R01\\TR_S37_T01_R01_0000.wav",
+      "hypothesis": "Bonjour, je m'appelle Hing. Je suis un du diote et je prends le français. Je mets la changai des hommes potibles au monde. Bonjour, tu m'attends moi? J'ai vendu aux hommes. Le métro, je me lève à cette heure.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S37",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T01_R01\\TR_S37_T01_R01_0001.wav",
+      "hypothesis": "Je vais en déchauffe, puis le pondage. Après, je reviens au cours. J'aime la claire des français proche-bancheur désormais. À midi, je commence à continuer de lire comment la personne l'approbit, j'écoutis les chelés",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S37",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T01_R01\\TR_S37_T01_R01_0002.wav",
+      "hypothesis": "Le soir, je mène à ta maison. Je coud parfois signaler un plat simple. Quand j'ai du temps, je couds de musique des matchs-barques. J'aime les couleurs bleues et les roches. Le lendé, je fais",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S37",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T01_R01\\TR_S37_T01_R01_0003.wav",
+      "hypothesis": "Je veux progresser. Je veux que ce soit un jour, je vais continuer.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S37",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T01_R01\\TR_S37_T01_R01_0004.wav",
+      "hypothesis": "Make sure you have your tone.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S37",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T11_R01\\TR_S37_T11_R01_0000.wav",
+      "hypothesis": "Le panseau va le mettons. La station est produite six mois. Le dissonneur est que l'oeil sur le vif monte et qu'il se dégâte. Le mi-tout a voulu utiliser sa milieu. Quand il y a beaucoup de monde, le lait s'y gagne.",
+      "reference": "je prends souvent le métro la station est près de chez moi je descends les escaliers et je valide mon ticket sur le quai j'attends le métro arrive toutes les cinq minutes quand il y a beaucoup de monde je reste calme je laisse sortir les personnes d'abord puis j'entre dans le métro j'entends prochaine station les annonces sont rapides alors je fais attention je regarde aussi le plan des lignes parfois je prends le bus je monte je dis bonjour et je m'assois je regarde la route par la fenêtre parfois je prends le train je vais à la gare et je regarde le panneau voie trois départ à midi dix je trouve ma place et je mets mon sac au dessus du siège le train part il roule vite je regarde le paysage des champs des maisons et des arbres pour un voyage je prends parfois un billet aller retour",
+      "speaker_id": "S37",
+      "text_id": "T11"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T11_R01\\TR_S37_T11_R01_0001.wav",
+      "hypothesis": "Le plus important est que les gens qui sont en train de se réunir, ne puissent pas être en train d'avoir des bouts.",
+      "reference": "je prends souvent le métro la station est près de chez moi je descends les escaliers et je valide mon ticket sur le quai j'attends le métro arrive toutes les cinq minutes quand il y a beaucoup de monde je reste calme je laisse sortir les personnes d'abord puis j'entre dans le métro j'entends prochaine station les annonces sont rapides alors je fais attention je regarde aussi le plan des lignes parfois je prends le bus je monte je dis bonjour et je m'assois je regarde la route par la fenêtre parfois je prends le train je vais à la gare et je regarde le panneau voie trois départ à midi dix je trouve ma place et je mets mon sac au dessus du siège le train part il roule vite je regarde le paysage des champs des maisons et des arbres pour un voyage je prends parfois un billet aller retour",
+      "speaker_id": "S37",
+      "text_id": "T11"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T11_R01\\TR_S37_T11_R01_0002.wav",
+      "hypothesis": "Je regarde la poule par le filet. Parfois, je prends le champ. Je veux regarder pour les gars de Bébio voir toi débarler mes tickets. J'ai trouvé ma presse d'un moumi messec du bing-dasek. Le tamba il a envie de regarder pour s'y aller.",
+      "reference": "je prends souvent le métro la station est près de chez moi je descends les escaliers et je valide mon ticket sur le quai j'attends le métro arrive toutes les cinq minutes quand il y a beaucoup de monde je reste calme je laisse sortir les personnes d'abord puis j'entre dans le métro j'entends prochaine station les annonces sont rapides alors je fais attention je regarde aussi le plan des lignes parfois je prends le bus je monte je dis bonjour et je m'assois je regarde la route par la fenêtre parfois je prends le train je vais à la gare et je regarde le panneau voie trois départ à midi dix je trouve ma place et je mets mon sac au dessus du siège le train part il roule vite je regarde le paysage des champs des maisons et des arbres pour un voyage je prends parfois un billet aller retour",
+      "speaker_id": "S37",
+      "text_id": "T11"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T11_R01\\TR_S37_T11_R01_0003.wav",
+      "hypothesis": "pour la voyage des chants des millions à Tistrois. Pour la voyage, le point de port-formpillage entour.",
+      "reference": "je prends souvent le métro la station est près de chez moi je descends les escaliers et je valide mon ticket sur le quai j'attends le métro arrive toutes les cinq minutes quand il y a beaucoup de monde je reste calme je laisse sortir les personnes d'abord puis j'entre dans le métro j'entends prochaine station les annonces sont rapides alors je fais attention je regarde aussi le plan des lignes parfois je prends le bus je monte je dis bonjour et je m'assois je regarde la route par la fenêtre parfois je prends le train je vais à la gare et je regarde le panneau voie trois départ à midi dix je trouve ma place et je mets mon sac au dessus du siège le train part il roule vite je regarde le paysage des champs des maisons et des arbres pour un voyage je prends parfois un billet aller retour",
+      "speaker_id": "S37",
+      "text_id": "T11"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T16_R01\\TR_S37_T16_R01_0000.wav",
+      "hypothesis": "2. Le music de la musique.",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S37",
+      "text_id": "T16"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T16_R01\\TR_S37_T16_R01_0001.wav",
+      "hypothesis": "de mon sens, avec du dire, je réponds oui. Le poids est mocheux. Le pour aussi en plein et préfère un deux-guites. Dès la première saison, je vois un double et c'est que le bleu dans le maire. Deux autres sails, je veux",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S37",
+      "text_id": "T16"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S37_T16_R01\\TR_S37_T16_R01_0002.wav",
+      "hypothesis": "dans cette planche. Reduire la pièce de l'information, le monde, le terre, le poids.",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S37",
+      "text_id": "T16"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0000.wav",
+      "hypothesis": "Bonjour, je m'appelle Aline. Je suis étudiant et j'ai appris le financeur. J'ai bidat chancé dans un bédit d'abattement. Aujourd'hui, j'est battu de mon",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0001.wav",
+      "hypothesis": "moi, j'ai 22 ans. Le matin je me livre cette douche. J'ai boit en the sun puis j'y prends une douche après j'en",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0002.wav",
+      "hypothesis": "Je mange à la cantonne.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0003.wav",
+      "hypothesis": "2 h, 3, 4 et 1 boule de poisson",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0004.wav",
+      "hypothesis": "La famille dit, j'ai dû dire et je lis. Le soir, je suis très à la maison. Je cuisine 8 fois. Sinon, je fais une",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0005.wav",
+      "hypothesis": "la simple.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0006.wav",
+      "hypothesis": "bleu, vert et rouge. Le lendé je fais ma divoire le samedi je mets mes prose. Je veux progresse, progesse.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0007.wav",
+      "hypothesis": "Je suis très heureuse pour vous.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0008.wav",
+      "hypothesis": "J'ai fait aussi attention au mot avec un homme et une cédifique majeur continue. Merci à bienvenue",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T01_R03\\TR_S38_T01_R03_0009.wav",
+      "hypothesis": "d'autres.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S38",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0000.wav",
+      "hypothesis": "Je suis en boue bête dans la ville. Je suis devant une grande place. J'ai doit aller à la gare, mais je ne connais pas le chime.",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0001.wav",
+      "hypothesis": "Je vois une dame et je demande, excuse-moi. Où est la gare si vous voulez? Elle a repris. La gare est de toi. Vous avez",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0002.wav",
+      "hypothesis": "d'aller une fois au premier, puis au deuxième, après,",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0003.wav",
+      "hypothesis": "continue deux minutes vous allez voir un gât battiment j'ai hépit deux doigts les bons à gauche",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0004.wav",
+      "hypothesis": "Beaucoup toi. Elle a dit oui c'est ça. Elle ajoute la carte et après tout, le temps hotel",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0005.wav",
+      "hypothesis": "Je marche et je gâche les bannues. Il y a eu qui, gâch avec une flèche",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0006.wav",
+      "hypothesis": "Je suis gondon, sur le shim. Je passe devant une boule lancée. Ça c'est très bon.",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0007.wav",
+      "hypothesis": "une pharmacie et une banque.",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0008.wav",
+      "hypothesis": "Je veux à chez elle.",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0009.wav",
+      "hypothesis": "acheter un billet, puis je sais que j'ai une poteille.",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T07_R02\\TR_S38_T07_R02_0010.wav",
+      "hypothesis": "Je demande encore, pouvez-vous répéter?",
+      "reference": "je suis un peu perdu dans la ville je suis devant une grande place je dois aller à la gare mais je ne connais pas le chemin je vois une dame et je demande excusez moi où est la gare s'il vous plaît elle répond la gare est tout droit vous allez jusqu'au grand pont puis vous tournez à gauche après vous continuez deux minutes vous allez voir un grand bâtiment je répète tout droit le pont à gauche puis tout droit elle dit oui c'est ça elle ajoute la gare est près d'un grand hôtel je marche et je regarde les panneaux il y a écrit gare avec une flèche je suis content sur le chemin je passe devant une boulangerie ça sent très bon je vois aussi une pharmacie et une banque enfin j'arrive à la gare je regarde l'heure il est dix heures cinq mon train est à dix heures trente j'ai le temps je vais acheter un billet puis je cherche la voie et je prends une bouteille d'eau si je ne comprends pas je demande encore pouvez vous répéter",
+      "speaker_id": "S38",
+      "text_id": "T07"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0000.wav",
+      "hypothesis": "Je ne me sens pas très bien aujourd'hui. J'ai mal à la gauche et un peu de fiert. J'disit d'aller chez le Madison.",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0001.wav",
+      "hypothesis": "j'ai pas honte de vous dire qu'à toi-même dans la salle d'attente il y a plus",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0002.wav",
+      "hypothesis": "du",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0003.wav",
+      "hypothesis": "Je me suis dit que je ne savais pas de ce qu'il y avait.",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0004.wav",
+      "hypothesis": "Je t'envoie, je suis fatiguée. Je tue ma... Et la gueule de ma tête",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0005.wav",
+      "hypothesis": "Il y a des choses qui sont très importantes.",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0006.wav",
+      "hypothesis": "Je veux beaucoup reposer et gêner des médicaments pendant trois jours.",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0007.wav",
+      "hypothesis": "j'ai demandé, j'ais pu aller quelques jours il répond oui mais pas tout si vous",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0008.wav",
+      "hypothesis": "Je dis, merci d'occuper.",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S38_T12_R05\\TR_S38_T12_R05_0009.wav",
+      "hypothesis": "J'y suis et je vais à la foire, merci. Je prends aussi une tisonne au mire. Moulin!",
+      "reference": "je ne me sens pas très bien aujourd'hui j'ai mal à la gorge et un peu de fièvre je décide d'aller chez le médecin je prends rendez vous à quatorze heures dans la salle d'attente il y a plusieurs personnes je m'assois et je respire doucement le médecin m'appelle entrez il demande qu'est ce qui ne va pas je réponds j'ai mal à la gorge je tousse un peu je suis fatigué je dors mal il regarde ma gorge puis il écoute ma respiration il dit ce n'est pas grave buvez beaucoup d'eau reposez vous et prenez ce médicament pendant trois jours je demande je peux aller en cours il répond oui mais pas trop si vous avez de la fièvre demain restez à la maison je dis merci docteur je sors et je vais à la pharmacie je prends aussi une tisane au miel",
+      "speaker_id": "S38",
+      "text_id": "T12"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T01_R01\\TR_S39_T01_R01_0000.wav",
+      "hypothesis": "Bonjour, je m'appelle Lan. Je suis étudiant à Jean-Pont des Françaises. J'habitais à Shanghai. Des embités par démons. Aujourd'hui, je parle des mois. Jai vendu son le matin.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S39",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T01_R01\\TR_S39_T01_R01_0001.wav",
+      "hypothesis": "Mais les voici d'or, je bois en des jours, puis je bois une douche. Après je vis en cours. J'ai mis la classe de français parce que parles des amis",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S39",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T01_R01\\TR_S39_T01_R01_0002.wav",
+      "hypothesis": "Amidé, je m'enlègue, gondine. Jouhi déli gum et proie croissant. La promidi j'ai dû dire Julie. Le soir je rentre à la",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S39",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T01_R01\\TR_S39_T01_R01_0003.wav",
+      "hypothesis": "la mission. Je cuisine parfois, sinon je prends un proie simple.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S39",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T01_R01\\TR_S39_T01_R01_0004.wav",
+      "hypothesis": "Quand j'ai du don, je gûtais la motie et je marque au parc jamais couler plus voir et au long de l'heure.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S39",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T01_R01\\TR_S39_T01_R01_0005.wav",
+      "hypothesis": "Je fais mes duvoir le samedi, le mai bourse. Je veux pro-caste chaque rouge, répéter lentement du dos roux roux",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S39",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T01_R01\\TR_S39_T01_R01_0006.wav",
+      "hypothesis": "Fils si attention au mot à verre, on, on et on. C'est difficile, vers",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S39",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T01_R01\\TR_S39_T01_R01_0007.wav",
+      "hypothesis": "Continue. Merci à ta pianton",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S39",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0000.wav",
+      "hypothesis": "Aujourd'hui, le temps change. Le matin il y a du soleil. À midi, le cible divin court. Là-bas la midi il plus en beau.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0001.wav",
+      "hypothesis": "Je pense en parplé et du vest, le corps, En thé jamais quand il fait choux Mais pas tour, je mets",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0002.wav",
+      "hypothesis": "Aussi la mer en la plage. En rive, je n'amène pas les ventes froides Je perds faire chètre à la mission",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0003.wav",
+      "hypothesis": "avec et en des choux.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0004.wav",
+      "hypothesis": "Je mets en pluie des châches châchures fermées. Au preu, on prendait mal et flu",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0005.wav",
+      "hypothesis": "l'arrivée et les arbres du Vénévoire, le OCO chantent en automne le FUI DONG BE",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0006.wav",
+      "hypothesis": "Les couleurs sont belles. J'ai eu orange rouge de mes larmes dans tes sucres, tes goreuses, les mardiants",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0007.wav",
+      "hypothesis": "Wendkotr de Kor, la perme d'I",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0008.wav",
+      "hypothesis": "Il a au hart du soleil et quelques nages. Je vais sortir, je vais marcher dans deux minutes dix",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0009.wav",
+      "hypothesis": "en un chat d'heure des fronces, phrases les soirs j'ai goûté la radio en français c'est une bonne la vie du",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T10_R01\\TR_S39_T10_R01_0010.wav",
+      "hypothesis": "pour campagne d'heure la langue, langue.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S39",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T13_R01\\TR_S39_T13_R01_0000.wav",
+      "hypothesis": "Ce soir je vais au restaurant avec des âmes. Nous avons une reservation à 19 heures",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S39",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T13_R01\\TR_S39_T13_R01_0001.wav",
+      "hypothesis": "le serveur nous accueille bonsoir nous disons bonsoirs, nous recadrons la menu il y a une soupe, une salade",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S39",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T13_R01\\TR_S39_T13_R01_0002.wav",
+      "hypothesis": "tout boulet hordis et du poison. Je choisis une soupe et on en plaît boulet, mon ami prend",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S39",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T13_R01\\TR_S39_T13_R01_0003.wav",
+      "hypothesis": "Bon, notre amie prend du poisson.",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S39",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T13_R01\\TR_S39_T13_R01_0004.wav",
+      "hypothesis": "propre, nous commandons des loups. Le cerf vers des mondes, plaît au Gézus. Je réponds, plais cela au plaid.",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S39",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T13_R01\\TR_S39_T13_R01_0005.wav",
+      "hypothesis": "nous parlons des nous éduder. Nous rions la soupe du jour, le boulet est bien cuite. À la fin je prends en 10 heures une",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S39",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T13_R01\\TR_S39_T13_R01_0006.wav",
+      "hypothesis": "une traite au pomme. Quand nous avons fini, je démède la diction, c'est le oublé. Nous paieons et nous disons",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S39",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S39_T13_R01\\TR_S39_T13_R01_0007.wav",
+      "hypothesis": "Merci, au revoir.",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S39",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T01_R01\\TR_S40_T01_R01_0000.wav",
+      "hypothesis": "C'est présenté, bonjour. Je m'appelle Aline. Je suis étudiant et j'apprends la français. J'habite à Shanghai dans un petit appétit de mon. Aujourd'hui",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S40",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T01_R01\\TR_S40_T01_R01_0001.wav",
+      "hypothesis": "Je pars des mois, j'ai vente des ans. Le matin je me lève à ses heures. Je bois en déjault puis je prends une douche après je vais à Gonch. J'aime la classe de français",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S40",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T01_R01\\TR_S40_T01_R01_0002.wav",
+      "hypothesis": "C'est parce que je pars avec des amis à Médit, je mange la gantine du riz, des légumes et un de poisson. Le premier dix, j'ai du dit et Julie le soir",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S40",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T01_R01\\TR_S40_T01_R01_0003.wav",
+      "hypothesis": "Je rentre la maison. Je cuisine parfois, sinon je prends en place-en. Quand j'ouvre du don, je coude de la musique et je marque. Je barre. J'aime le couleur bleu",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S40",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T01_R01\\TR_S40_T01_R01_0004.wav",
+      "hypothesis": "Verre et rouge Le lendi, je vais aimer de voir. De samedi, je me rebose",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S40",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T01_R01\\TR_S40_T01_R01_0005.wav",
+      "hypothesis": "Je veux progresser. C'est chaque jour, j'ai le droit d'aider moi de tout roue. Je fais un addition au mot avec en et en",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S40",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T01_R01\\TR_S40_T01_R01_0006.wav",
+      "hypothesis": "C'est difficile, mais je continue. Merci et à peu d'eux!",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S40",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T05_R01\\TR_S40_T05_R01_0000.wav",
+      "hypothesis": "Au café je suis dans un café à Paris. Il est 3h30, je m'assois près de la fendaire. Le serre à refaire est dit bonjour qu'est-ce que vous prenez?",
+      "reference": "je suis dans un café à paris il est quinze heures trente je m'assois près de la fenêtre le serveur arrive et dit bonjour qu'est ce que vous prenez je réponds bonjour je voudrais un chocolat chaud s'il vous plaît il demande avec du sucre je dis oui un peu merci je regarde le menu il y a des croissants des crêpes des sandwiches et des salades j'ai faim alors je commande aussi une crêpe au citron le serveur note et il part autour de moi les gens parlent et rient il y a une musique douce je regarde la rue des voitures des vélos et des touristes il fait beau mais il y a un peu de vent je demande aussi vous avez du wifi le serveur répond oui le mot de passe est sur le ticket quand la boisson arrive je dis c'est parfait à la fin je paie et je dis au revoir bonne journée",
+      "speaker_id": "S40",
+      "text_id": "T05"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T05_R01\\TR_S40_T05_R01_0001.wav",
+      "hypothesis": "Je vais vous dire en chocolat chaud, s'il vous plaît. Il demande avec du sucre je dis oui un beurre merci.",
+      "reference": "je suis dans un café à paris il est quinze heures trente je m'assois près de la fenêtre le serveur arrive et dit bonjour qu'est ce que vous prenez je réponds bonjour je voudrais un chocolat chaud s'il vous plaît il demande avec du sucre je dis oui un peu merci je regarde le menu il y a des croissants des crêpes des sandwiches et des salades j'ai faim alors je commande aussi une crêpe au citron le serveur note et il part autour de moi les gens parlent et rient il y a une musique douce je regarde la rue des voitures des vélos et des touristes il fait beau mais il y a un peu de vent je demande aussi vous avez du wifi le serveur répond oui le mot de passe est sur le ticket quand la boisson arrive je dis c'est parfait à la fin je paie et je dis au revoir bonne journée",
+      "speaker_id": "S40",
+      "text_id": "T05"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T05_R01\\TR_S40_T05_R01_0002.wav",
+      "hypothesis": "Il y a des croissants, des crêpes, des sandwichs et des alettes. J'ai faim alors je commande aux unicapes aux cyclons. Le serveur note que",
+      "reference": "je suis dans un café à paris il est quinze heures trente je m'assois près de la fenêtre le serveur arrive et dit bonjour qu'est ce que vous prenez je réponds bonjour je voudrais un chocolat chaud s'il vous plaît il demande avec du sucre je dis oui un peu merci je regarde le menu il y a des croissants des crêpes des sandwiches et des salades j'ai faim alors je commande aussi une crêpe au citron le serveur note et il part autour de moi les gens parlent et rient il y a une musique douce je regarde la rue des voitures des vélos et des touristes il fait beau mais il y a un peu de vent je demande aussi vous avez du wifi le serveur répond oui le mot de passe est sur le ticket quand la boisson arrive je dis c'est parfait à la fin je paie et je dis au revoir bonne journée",
+      "speaker_id": "S40",
+      "text_id": "T05"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T05_R01\\TR_S40_T05_R01_0003.wav",
+      "hypothesis": "le part autour de moi, les gens parlent in chikh. Il y a une musique douce",
+      "reference": "je suis dans un café à paris il est quinze heures trente je m'assois près de la fenêtre le serveur arrive et dit bonjour qu'est ce que vous prenez je réponds bonjour je voudrais un chocolat chaud s'il vous plaît il demande avec du sucre je dis oui un peu merci je regarde le menu il y a des croissants des crêpes des sandwiches et des salades j'ai faim alors je commande aussi une crêpe au citron le serveur note et il part autour de moi les gens parlent et rient il y a une musique douce je regarde la rue des voitures des vélos et des touristes il fait beau mais il y a un peu de vent je demande aussi vous avez du wifi le serveur répond oui le mot de passe est sur le ticket quand la boisson arrive je dis c'est parfait à la fin je paie et je dis au revoir bonne journée",
+      "speaker_id": "S40",
+      "text_id": "T05"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T05_R01\\TR_S40_T05_R01_0004.wav",
+      "hypothesis": "Je regarde la rue des voitures, de vélos et des touristes. Il fait beau mais il y a un bout de bon. Je demande aux y vous avez du wifi.",
+      "reference": "je suis dans un café à paris il est quinze heures trente je m'assois près de la fenêtre le serveur arrive et dit bonjour qu'est ce que vous prenez je réponds bonjour je voudrais un chocolat chaud s'il vous plaît il demande avec du sucre je dis oui un peu merci je regarde le menu il y a des croissants des crêpes des sandwiches et des salades j'ai faim alors je commande aussi une crêpe au citron le serveur note et il part autour de moi les gens parlent et rient il y a une musique douce je regarde la rue des voitures des vélos et des touristes il fait beau mais il y a un peu de vent je demande aussi vous avez du wifi le serveur répond oui le mot de passe est sur le ticket quand la boisson arrive je dis c'est parfait à la fin je paie et je dis au revoir bonne journée",
+      "speaker_id": "S40",
+      "text_id": "T05"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T05_R01\\TR_S40_T05_R01_0005.wav",
+      "hypothesis": "Le serveur va reposer bon oui le monde passe sur le ticket. Quand la boisson arrive je dis c'est parfait à la fin j'appel et je dis au revanche",
+      "reference": "je suis dans un café à paris il est quinze heures trente je m'assois près de la fenêtre le serveur arrive et dit bonjour qu'est ce que vous prenez je réponds bonjour je voudrais un chocolat chaud s'il vous plaît il demande avec du sucre je dis oui un peu merci je regarde le menu il y a des croissants des crêpes des sandwiches et des salades j'ai faim alors je commande aussi une crêpe au citron le serveur note et il part autour de moi les gens parlent et rient il y a une musique douce je regarde la rue des voitures des vélos et des touristes il fait beau mais il y a un peu de vent je demande aussi vous avez du wifi le serveur répond oui le mot de passe est sur le ticket quand la boisson arrive je dis c'est parfait à la fin je paie et je dis au revoir bonne journée",
+      "speaker_id": "S40",
+      "text_id": "T05"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T05_R01\\TR_S40_T05_R01_0006.wav",
+      "hypothesis": "Au revoir. Bonne journée!",
+      "reference": "je suis dans un café à paris il est quinze heures trente je m'assois près de la fenêtre le serveur arrive et dit bonjour qu'est ce que vous prenez je réponds bonjour je voudrais un chocolat chaud s'il vous plaît il demande avec du sucre je dis oui un peu merci je regarde le menu il y a des croissants des crêpes des sandwiches et des salades j'ai faim alors je commande aussi une crêpe au citron le serveur note et il part autour de moi les gens parlent et rient il y a une musique douce je regarde la rue des voitures des vélos et des touristes il fait beau mais il y a un peu de vent je demande aussi vous avez du wifi le serveur répond oui le mot de passe est sur le ticket quand la boisson arrive je dis c'est parfait à la fin je paie et je dis au revoir bonne journée",
+      "speaker_id": "S40",
+      "text_id": "T05"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T14_R01\\TR_S40_T14_R01_0000.wav",
+      "hypothesis": "Appelez pour réserver, je dois appeler un hotel pour résver une chambre. Je prends mon téléphone et j'en combourse le numéro. Une personne répond",
+      "reference": "je dois appeler un hôtel pour réserver une chambre je prends mon téléphone et je compose le numéro une personne répond bonjour hôtel du centre je dis bonjour je voudrais réserver une chambre pour deux nuits s'il vous plaît elle demande pour quelles dates je réponds pour le douze et le treize avril elle demande une chambre simple ou double je dis une chambre simple avec une salle de bain elle demande votre nom s'il vous plaît je réponds je m'appelle lin zhang elle confirme très bien arrivée à partir de quinze heures petit déjeuner inclus je dis parfait quel est le prix elle répond soixante euros par nuit je dis d'accord merci beaucoup elle dit merci à bientôt je raccroche",
+      "speaker_id": "S40",
+      "text_id": "T14"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T14_R01\\TR_S40_T14_R01_0001.wav",
+      "hypothesis": "Bonjour, au-delà du centre. Je dis bonjour je voudrais réserver une chambre bonne de suiner s'il vous plaît elle demande",
+      "reference": "je dois appeler un hôtel pour réserver une chambre je prends mon téléphone et je compose le numéro une personne répond bonjour hôtel du centre je dis bonjour je voudrais réserver une chambre pour deux nuits s'il vous plaît elle demande pour quelles dates je réponds pour le douze et le treize avril elle demande une chambre simple ou double je dis une chambre simple avec une salle de bain elle demande votre nom s'il vous plaît je réponds je m'appelle lin zhang elle confirme très bien arrivée à partir de quinze heures petit déjeuner inclus je dis parfait quel est le prix elle répond soixante euros par nuit je dis d'accord merci beaucoup elle dit merci à bientôt je raccroche",
+      "speaker_id": "S40",
+      "text_id": "T14"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T14_R01\\TR_S40_T14_R01_0002.wav",
+      "hypothesis": "pour galette. Je réponds, pour le douze elle est très à revir. Elle demande une chambre simple ou double. Je dis une chambre",
+      "reference": "je dois appeler un hôtel pour réserver une chambre je prends mon téléphone et je compose le numéro une personne répond bonjour hôtel du centre je dis bonjour je voudrais réserver une chambre pour deux nuits s'il vous plaît elle demande pour quelles dates je réponds pour le douze et le treize avril elle demande une chambre simple ou double je dis une chambre simple avec une salle de bain elle demande votre nom s'il vous plaît je réponds je m'appelle lin zhang elle confirme très bien arrivée à partir de quinze heures petit déjeuner inclus je dis parfait quel est le prix elle répond soixante euros par nuit je dis d'accord merci beaucoup elle dit merci à bientôt je raccroche",
+      "speaker_id": "S40",
+      "text_id": "T14"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T14_R01\\TR_S40_T14_R01_0003.wav",
+      "hypothesis": "avec une cellule de ban. Elle demande votre nom s'il vous plaît",
+      "reference": "je dois appeler un hôtel pour réserver une chambre je prends mon téléphone et je compose le numéro une personne répond bonjour hôtel du centre je dis bonjour je voudrais réserver une chambre pour deux nuits s'il vous plaît elle demande pour quelles dates je réponds pour le douze et le treize avril elle demande une chambre simple ou double je dis une chambre simple avec une salle de bain elle demande votre nom s'il vous plaît je réponds je m'appelle lin zhang elle confirme très bien arrivée à partir de quinze heures petit déjeuner inclus je dis parfait quel est le prix elle répond soixante euros par nuit je dis d'accord merci beaucoup elle dit merci à bientôt je raccroche",
+      "speaker_id": "S40",
+      "text_id": "T14"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T14_R01\\TR_S40_T14_R01_0004.wav",
+      "hypothesis": "Je réponds. Je me bats la ligne, Jean. Elle confirme. Très bien! Arrivé à partir de 15h, petit-re-de-journé en clue. Je dis...",
+      "reference": "je dois appeler un hôtel pour réserver une chambre je prends mon téléphone et je compose le numéro une personne répond bonjour hôtel du centre je dis bonjour je voudrais réserver une chambre pour deux nuits s'il vous plaît elle demande pour quelles dates je réponds pour le douze et le treize avril elle demande une chambre simple ou double je dis une chambre simple avec une salle de bain elle demande votre nom s'il vous plaît je réponds je m'appelle lin zhang elle confirme très bien arrivée à partir de quinze heures petit déjeuner inclus je dis parfait quel est le prix elle répond soixante euros par nuit je dis d'accord merci beaucoup elle dit merci à bientôt je raccroche",
+      "speaker_id": "S40",
+      "text_id": "T14"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T14_R01\\TR_S40_T14_R01_0005.wav",
+      "hypothesis": "Parfait. Quel est le prix? Elle répond 60 euros par nu. Je dis d'accord. Merci beaucoup. Elle dit merci à bien de...",
+      "reference": "je dois appeler un hôtel pour réserver une chambre je prends mon téléphone et je compose le numéro une personne répond bonjour hôtel du centre je dis bonjour je voudrais réserver une chambre pour deux nuits s'il vous plaît elle demande pour quelles dates je réponds pour le douze et le treize avril elle demande une chambre simple ou double je dis une chambre simple avec une salle de bain elle demande votre nom s'il vous plaît je réponds je m'appelle lin zhang elle confirme très bien arrivée à partir de quinze heures petit déjeuner inclus je dis parfait quel est le prix elle répond soixante euros par nuit je dis d'accord merci beaucoup elle dit merci à bientôt je raccroche",
+      "speaker_id": "S40",
+      "text_id": "T14"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S40_T14_R01\\TR_S40_T14_R01_0006.wav",
+      "hypothesis": "Je crois que je vais faire ça.",
+      "reference": "je dois appeler un hôtel pour réserver une chambre je prends mon téléphone et je compose le numéro une personne répond bonjour hôtel du centre je dis bonjour je voudrais réserver une chambre pour deux nuits s'il vous plaît elle demande pour quelles dates je réponds pour le douze et le treize avril elle demande une chambre simple ou double je dis une chambre simple avec une salle de bain elle demande votre nom s'il vous plaît je réponds je m'appelle lin zhang elle confirme très bien arrivée à partir de quinze heures petit déjeuner inclus je dis parfait quel est le prix elle répond soixante euros par nuit je dis d'accord merci beaucoup elle dit merci à bientôt je raccroche",
+      "speaker_id": "S40",
+      "text_id": "T14"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0000.wav",
+      "hypothesis": "Bonjour, je m'appelle Lin. Je suis étudiante et rebondie le français. J'habite à Shanghai dans son bidet d'un parc d'au moins. Aujourd'hui, je parle de moi.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0001.wav",
+      "hypothesis": "Le matin, je me lève à 7h. Je bois son de chaud. Puis-je prendre une douche à baisser? Je vais un goût.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0002.wav",
+      "hypothesis": "J'aime la classe de français parce que je peux parler avec des amis. Aux medecs, je mange à la gandine.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0003.wav",
+      "hypothesis": "des légumes, c'est un peu de poisson.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0004.wav",
+      "hypothesis": "La perme est de la nuit. Je suis dutée et je lis. Le soir, je rentre à la maison. Je cuisine.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0005.wav",
+      "hypothesis": "parfois sinon je prends son play simple carré du don j'ai j'aime j'aie goûter la musique et j'en marche au",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0006.wav",
+      "hypothesis": "parc. Je mets les couleurs plus vertes, rouge. Le lundi je fais mes devoirs le samedi",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0007.wav",
+      "hypothesis": "Je me jure que je ne vais pas te faire de la même chose.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0008.wav",
+      "hypothesis": "Je suis heureuse de voir ce qu'on a fait.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T01_R01\\TR_S41_T01_R01_0009.wav",
+      "hypothesis": "Mère continue, Max et à bien d'hommes.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S41",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0000.wav",
+      "hypothesis": "En revanche, le monde change. Le monde est de la soleil.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0001.wav",
+      "hypothesis": "plus d'impôt, reprends son partage plus et une veste le réel. Et les gens ne peuvent pas",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0002.wav",
+      "hypothesis": "pas trop. Je n'ai aussi l'amener à la plage, à Yver. Je ne mets pas le verre franc en",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0003.wav",
+      "hypothesis": "de la maison, le fait d'avoir un hôpital, des machines, des vagues et des choses.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0004.wav",
+      "hypothesis": "Je ne suis pas très fermée en pendant les flèches à l'arrivée.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0005.wav",
+      "hypothesis": "les arbres deviennent non verts. Les soirs sont chendons, en haut",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0006.wav",
+      "hypothesis": "dans les filles d'ambon. Les couleurs sont belles, je ne suis pas orange,",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0007.wav",
+      "hypothesis": "mais on dit que c'est le gars à deux",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0008.wav",
+      "hypothesis": "de guerre, la Mme Edwin, gâthe d'une guerre rapomédique. Il a eu une ouha du soleil",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0009.wav",
+      "hypothesis": "et car le quid, euh, nuage, nuages, je vais sortir, je veux marcher 20 minutes à ce que les fruits",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0010.wav",
+      "hypothesis": "de la haine, le soir, j'ai goûté la Haidio en français. C'est une bonne habitude pour les campagnes.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T10_R01\\TR_S41_T10_R01_0011.wav",
+      "hypothesis": "de la log.",
+      "reference": "aujourd'hui le temps change le matin il y a du soleil à midi le ciel devient gris l'après midi il pleut un peu je prends un parapluie et une veste légère en été j'aime quand il fait chaud mais pas trop j'aime aussi la mer et la plage en hiver je n'aime pas le vent froid je préfère rester à la maison avec un thé chaud je mets un pull et des chaussures fermées au printemps les fleurs arrivent et les arbres deviennent verts les oiseaux chantent en automne les feuilles tombent les couleurs sont belles jaune orange rouge demain la météo dit dix huit degrés le matin et vingt quatre degrés l'après midi il y aura du soleil et quelques nuages je vais sortir je vais marcher trente minutes et acheter des fruits frais le soir j'écoute la radio en français c'est une bonne habitude pour comprendre la langue",
+      "speaker_id": "S41",
+      "text_id": "T10"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0000.wav",
+      "hypothesis": "J'arrive à laudelle à saisir, dix avec une valise. À la réception je dis bonjour j'ai une réserveille",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0001.wav",
+      "hypothesis": "la réception est sur les demandes mondiales possible. Elle va hiver mon nom",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0002.wav",
+      "hypothesis": "mais dans une gâte elle a des vautres chambres et aux trois émets d'âge. Le poudre, des genoux et de sètre",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0003.wav",
+      "hypothesis": "à des seurs, les gens ont le droit de faire un tour.",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0004.wav",
+      "hypothesis": "Elle est très bonne. Oui, bien sûr. Le monde basse sur ces barbières. Je dis merci.",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0005.wav",
+      "hypothesis": "La scie sur Denla, Champre, Ilea et Lille une double et une finne, la sale de Bonnet.",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0006.wav",
+      "hypothesis": "Je pense que je suis plus fatiguée mais quand on repose,",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0007.wav",
+      "hypothesis": "et puis je sors pas d'ici",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0008.wav",
+      "hypothesis": "dans la huile, je vois une blanche qui rachite et sonne-wich",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0009.wav",
+      "hypothesis": "Je vous marche le lendemain de la hiver.",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S41_T15_R01\\TR_S41_T15_R01_0010.wav",
+      "hypothesis": "et je dors.",
+      "reference": "j'arrive à l'hôtel à seize heures dix avec une valise à la réception je dis bonjour j'ai une réservation la réceptionniste sourit et demande mon passeport elle vérifie mon nom et me donne une carte elle dit votre chambre est au troisième étage le petit déjeuner est de sept heures à dix heures je demande le wifi est gratuit elle répond oui bien sûr le mot de passe est sur ce papier je dis merci je prends l'ascenseur dans la chambre il y a un lit une table et une fenêtre la salle de bain est propre je pose ma valise et je m'assois je suis un peu fatigué mais content je prends une douche puis je sors pour dîner dans la rue je vois une boulangerie j'achète un sandwich et une bouteille d'eau le soir je prépare mon plan pour demain je veux marcher le long de la rivière je mets mon réveil à huit heures et je dors",
+      "speaker_id": "S41",
+      "text_id": "T15"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T01_R03\\TR_S42_T01_R03_0000.wav",
+      "hypothesis": "C'est présente. Bonjour, je m'appelle Ali. Je suis étudiante et pertin de français, habitant en Chandaï dans un bidi à Bère du Monde. Aujourd'hui, j'ai parlé des mois. J'avais tous les ans.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S42",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T01_R03\\TR_S42_T01_R03_0001.wav",
+      "hypothesis": "Je ne vais pas parler avec des amis.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S42",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T01_R03\\TR_S42_T01_R03_0002.wav",
+      "hypothesis": "la coutine, deux roues de lucrime à la poudre pour acheter, la perme est dit, j'ai tout dit en gelé. Le soir je retire à la mission. Je cousine parfois sinon j'y prends en place",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S42",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T01_R03\\TR_S42_T01_R03_0003.wav",
+      "hypothesis": "Comme j'ai tout le temps, je vais goûter la musique et je me range au percle.",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S42",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T01_R03\\TR_S42_T01_R03_0004.wav",
+      "hypothesis": "Je mets les couleurs bleues, vertes et enroches. Les lundis je fonds mes douilles. Le samedi je mets une roue pas. Je vais projeter le récit chaque jour. J'ai pété lentement du",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S42",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T01_R03\\TR_S42_T01_R03_0005.wav",
+      "hypothesis": "Je fais aussi attention aux moques en E1. Cette difficile, manger continue. Merci à vous d'avoir regardé!",
+      "reference": "bonjour je m'appelle lin je suis étudiant et j'apprends le français j'habite à shanghai dans un petit appartement aujourd'hui je parle de moi j'ai vingt deux ans le matin je me lève à sept heures je bois un thé chaud puis je prends une douche après je vais en cours j'aime la classe de français parce que je peux parler avec des amis à midi je mange à la cantine du riz des légumes et un peu de poisson l'après midi j'étudie et je lis le soir je rentre à la maison je cuisine parfois sinon je prends un plat simple quand j'ai du temps j'écoute de la musique et je marche au parc j'aime les couleurs bleu vert et rouge le lundi je fais mes devoirs le samedi je me repose je veux progresser chaque jour je répète lentement tu tout roue rue je fais aussi attention aux mots avec an on et in c'est difficile mais je continue merci et à bientôt",
+      "speaker_id": "S42",
+      "text_id": "T01"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T13_R03\\TR_S42_T13_R03_0000.wav",
+      "hypothesis": "Au restaurant ce soir, le réel restaurant a été amusé. Il n'a pas eu une restauration à 19h30. Le serveur ne s'aguit pas.",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S42",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T13_R03\\TR_S42_T13_R03_0001.wav",
+      "hypothesis": "On a mis le bâtiment, on a pas trop de poignées.",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S42",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T13_R03\\TR_S42_T13_R03_0002.wav",
+      "hypothesis": "d'eau.",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S42",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T13_R03\\TR_S42_T13_R03_0003.wav",
+      "hypothesis": "parler de nos études, nous réunions la soupe échoude.",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S42",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T13_R03\\TR_S42_T13_R03_0004.wav",
+      "hypothesis": "La poulette bien guise. A la fin, j'ai reçu 10 heures une tête au boom. Qu'est-ce que nous avons failli? Je demande l'addition s'il vous plaît. Nous baillons et nous additionnons. Merci au aurore!",
+      "reference": "ce soir je vais au restaurant avec deux amis nous avons une réservation à dix neuf heures trente le serveur nous accueille bonsoir nous disons bonsoir nous regardons le menu il y a une soupe une salade du poulet rôti et du poisson je choisis une soupe et un plat de poulet mon ami prend des pâtes mon autre ami prend du poisson pour boire nous commandons de l'eau le serveur demande plate ou gazeuse je réponds plate s'il vous plaît je demande aussi vous avez du pain pendant le repas nous parlons de nos études nous rions la soupe est chaude le poulet est bien cuit à la fin je prends un dessert une tarte aux pommes quand nous avons fini je demande l'addition s'il vous plaît nous payons et nous disons merci au revoir",
+      "speaker_id": "S42",
+      "text_id": "T13"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T16_R05\\TR_S42_T16_R05_0000.wav",
+      "hypothesis": "au musée, tout le monde révisite un musée. Jamais il y a des photos et des photos. À 10h, les produits ont dû être désertes devant les musées. Il y a une grande délication de visites",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S42",
+      "text_id": "T16"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T16_R05\\TR_S42_T16_R05_0001.wav",
+      "hypothesis": "Au déchet, j'ai dit « Bonjour, habillez-vous plein? » La baisseur de tout monde est doutante des robots. Oui, je fais un mois cher. Je poursensé en blanc et pouvoir en outiquer",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S42",
+      "text_id": "T16"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T16_R05\\TR_S42_T16_R05_0002.wav",
+      "hypothesis": "Dans la première cell, je vais en doubler avec un sel bleu en une meurre. Dans une orcell, je vois une staine du planche. J'ai lié les petites informations. La nom, la date.",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S42",
+      "text_id": "T16"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T16_R05\\TR_S42_T16_R05_0003.wav",
+      "hypothesis": "Les bêtes, les marchés dans des monds, les barres de peau. Le bourroir en douteux, les neufs de peaux fontre par qu'il faut expliquer le lieu.",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S42",
+      "text_id": "T16"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T16_R05\\TR_S42_T16_R05_0004.wav",
+      "hypothesis": "Je peux aussi en photo ses flèches. A la fin, je vais à la pique. Roche a une carte passée là. J'ai dit merci. Puis je rentre. Je suis comme dans Angers-Portes.",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S42",
+      "text_id": "T16"
+    },
+    {
+      "audio_path": "data\\TR36-42_slice\\TR_S42_T16_R05\\TR_S42_T16_R05_0005.wav",
+      "hypothesis": "Prère, quel oeuf moi en français?",
+      "reference": "demain je visite un musée j'aime les tableaux et les photos à dix heures je prends le bus je descends devant le musée il y a une grande entrée et beaucoup de visiteurs au guichet je dis bonjour un billet s'il vous plaît la personne demande étudiant je réponds oui le prix est moins cher je prends aussi un plan et parfois un audio guide dans la première salle je vois un tableau avec un ciel bleu et une mer dans une autre salle je vois une statue blanche je lis les petites informations le nom la date le pays je marche lentement je prends des pauses je bois un peu d'eau je ne parle pas fort parce qu'il faut respecter le lieu je prends aussi une photo sans flash à la fin je vais à la boutique j'achète une carte postale je dis merci puis je rentre je suis content et j'ai appris quelques mots en français",
+      "speaker_id": "S42",
+      "text_id": "T16"
+    }
+  ]
+}

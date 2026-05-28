@@ -1,0 +1,157 @@
+rows=200 train=144 test=56
+baseline_reference
+  overall_best_macro_f1=0.5900 (embedding_only_rf_oversample_tuned)
+  weak_best_avg_f1=0.4118 (embedding_only_logreg_oversample_tuned)
+
+[temporal_only_logreg_oversample_default] macro_f1=0.4514 micro_f1=0.4843 weak_avg_f1=0.3618
+  nasal_vowel_error: precision=0.5357 recall=0.5357 f1=0.5357
+  r_error: precision=0.4762 recall=0.4167 f1=0.4444
+  devoicing_of_voiced_consonants: precision=0.5000 recall=0.5000 f1=0.5000
+  mispronunciation: precision=0.6000 recall=0.4054 f1=0.4839
+  liaison_enchainement_error: precision=0.5417 recall=0.3939 f1=0.4561
+  final_consonant_omission: precision=0.6875 recall=0.6111 f1=0.6471
+  omission: precision=0.2273 recall=0.5000 f1=0.3125
+  substitution: precision=0.3333 recall=0.4545 f1=0.3846
+  long_pause: precision=0.4211 recall=0.6154 f1=0.5000
+  repetition: precision=0.2500 recall=0.2500 f1=0.2500
+
+temporal_only_logreg_oversample_thresholds=[0.1, 0.1, 0.40000000000000013, 0.1, 0.1, 0.1, 0.3500000000000001, 0.8500000000000002, 0.20000000000000004, 0.8500000000000002]
+[temporal_only_logreg_oversample_tuned] macro_f1=0.5563 micro_f1=0.6105 weak_avg_f1=0.4158
+  nasal_vowel_error: precision=0.5556 recall=0.8929 f1=0.6849
+  r_error: precision=0.4186 recall=0.7500 f1=0.5373
+  devoicing_of_voiced_consonants: precision=0.5333 recall=0.6154 f1=0.5714
+  mispronunciation: precision=0.6585 recall=0.7297 f1=0.6923
+  liaison_enchainement_error: precision=0.6216 recall=0.6970 f1=0.6571
+  final_consonant_omission: precision=0.6739 recall=0.8611 f1=0.7561
+  omission: precision=0.2222 recall=0.6000 f1=0.3243
+  substitution: precision=0.4167 recall=0.4545 f1=0.4348
+  long_pause: precision=0.4167 recall=0.7692 f1=0.5405
+  repetition: precision=0.6667 recall=0.2500 f1=0.3636
+
+[temporal_only_rf_oversample_default] macro_f1=0.2929 micro_f1=0.4536 weak_avg_f1=0.0742
+  nasal_vowel_error: precision=0.5625 recall=0.3214 f1=0.4091
+  r_error: precision=0.0000 recall=0.0000 f1=0.0000
+  devoicing_of_voiced_consonants: precision=0.4706 recall=0.6154 f1=0.5333
+  mispronunciation: precision=0.6765 recall=0.6216 f1=0.6479
+  liaison_enchainement_error: precision=0.6000 recall=0.2727 f1=0.3750
+  final_consonant_omission: precision=0.6667 recall=0.6667 f1=0.6667
+  omission: precision=0.3333 recall=0.1000 f1=0.1538
+  substitution: precision=0.0000 recall=0.0000 f1=0.0000
+  long_pause: precision=1.0000 recall=0.0769 f1=0.1429
+  repetition: precision=0.0000 recall=0.0000 f1=0.0000
+
+temporal_only_rf_oversample_thresholds=[0.3500000000000001, 0.30000000000000004, 0.45000000000000007, 0.1, 0.30000000000000004, 0.1, 0.25000000000000006, 0.1, 0.3500000000000001, 0.20000000000000004]
+[temporal_only_rf_oversample_tuned] macro_f1=0.5715 micro_f1=0.6265 weak_avg_f1=0.3408
+  nasal_vowel_error: precision=0.5306 recall=0.9286 f1=0.6753
+  r_error: precision=0.4792 recall=0.9583 f1=0.6389
+  devoicing_of_voiced_consonants: precision=0.5200 recall=1.0000 f1=0.6842
+  mispronunciation: precision=0.6607 recall=1.0000 f1=0.7957
+  liaison_enchainement_error: precision=0.6596 recall=0.9394 f1=0.7750
+  final_consonant_omission: precision=0.6429 recall=1.0000 f1=0.7826
+  omission: precision=0.1852 recall=1.0000 f1=0.3125
+  substitution: precision=0.2143 recall=0.8182 f1=0.3396
+  long_pause: precision=0.4286 recall=0.4615 f1=0.4444
+  repetition: precision=0.1818 recall=0.5000 f1=0.2667
+
+[temporal_plus_targeted_logreg_oversample_default] macro_f1=0.4219 micro_f1=0.4619 weak_avg_f1=0.3021
+  nasal_vowel_error: precision=0.5484 recall=0.6071 f1=0.5763
+  r_error: precision=0.4167 recall=0.4167 f1=0.4167
+  devoicing_of_voiced_consonants: precision=0.4211 recall=0.3077 f1=0.3556
+  mispronunciation: precision=0.6818 recall=0.4054 f1=0.5085
+  liaison_enchainement_error: precision=0.7000 recall=0.4242 f1=0.5283
+  final_consonant_omission: precision=0.7143 recall=0.5556 f1=0.6250
+  omission: precision=0.2000 recall=0.5000 f1=0.2857
+  substitution: precision=0.3125 recall=0.4545 f1=0.3704
+  long_pause: precision=0.3636 recall=0.6154 f1=0.4571
+  repetition: precision=0.0769 recall=0.1250 f1=0.0952
+
+temporal_plus_targeted_logreg_oversample_thresholds=[0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.7000000000000002, 0.8500000000000002, 0.3500000000000001, 0.15000000000000002]
+[temporal_plus_targeted_logreg_oversample_tuned] macro_f1=0.5423 micro_f1=0.5925 weak_avg_f1=0.4004
+  nasal_vowel_error: precision=0.5000 recall=0.7857 f1=0.6111
+  r_error: precision=0.4750 recall=0.7917 f1=0.5938
+  devoicing_of_voiced_consonants: precision=0.4857 recall=0.6538 f1=0.5574
+  mispronunciation: precision=0.6389 recall=0.6216 f1=0.6301
+  liaison_enchainement_error: precision=0.6316 recall=0.7273 f1=0.6761
+  final_consonant_omission: precision=0.7073 recall=0.8056 f1=0.7532
+  omission: precision=0.2632 recall=0.5000 f1=0.3448
+  substitution: precision=0.5000 recall=0.4545 f1=0.4762
+  long_pause: precision=0.4167 recall=0.7692 f1=0.5405
+  repetition: precision=0.1765 recall=0.3750 f1=0.2400
+
+[temporal_plus_targeted_rf_oversample_default] macro_f1=0.3049 micro_f1=0.4530 weak_avg_f1=0.0714
+  nasal_vowel_error: precision=0.5556 recall=0.3571 f1=0.4348
+  r_error: precision=0.5000 recall=0.0833 f1=0.1429
+  devoicing_of_voiced_consonants: precision=0.4516 recall=0.5385 f1=0.4912
+  mispronunciation: precision=0.6562 recall=0.5676 f1=0.6087
+  liaison_enchainement_error: precision=0.7500 recall=0.2727 f1=0.4000
+  final_consonant_omission: precision=0.7059 recall=0.6667 f1=0.6857
+  omission: precision=0.2500 recall=0.1000 f1=0.1429
+  substitution: precision=0.0000 recall=0.0000 f1=0.0000
+  long_pause: precision=1.0000 recall=0.0769 f1=0.1429
+  repetition: precision=0.0000 recall=0.0000 f1=0.0000
+
+temporal_plus_targeted_rf_oversample_thresholds=[0.30000000000000004, 0.30000000000000004, 0.3500000000000001, 0.1, 0.30000000000000004, 0.3500000000000001, 0.20000000000000004, 0.1, 0.30000000000000004, 0.1]
+[temporal_plus_targeted_rf_oversample_tuned] macro_f1=0.5747 micro_f1=0.6115 weak_avg_f1=0.3600
+  nasal_vowel_error: precision=0.5091 recall=1.0000 f1=0.6747
+  r_error: precision=0.4792 recall=0.9583 f1=0.6389
+  devoicing_of_voiced_consonants: precision=0.4815 recall=1.0000 f1=0.6500
+  mispronunciation: precision=0.6607 recall=1.0000 f1=0.7957
+  liaison_enchainement_error: precision=0.6327 recall=0.9394 f1=0.7561
+  final_consonant_omission: precision=0.6545 recall=1.0000 f1=0.7912
+  omission: precision=0.1852 recall=1.0000 f1=0.3125
+  substitution: precision=0.2381 recall=0.9091 f1=0.3774
+  long_pause: precision=0.3793 recall=0.8462 f1=0.5238
+  repetition: precision=0.1333 recall=0.7500 f1=0.2264
+
+[temporal_fusion_logreg_oversample_default] macro_f1=0.4169 micro_f1=0.4597 weak_avg_f1=0.2806
+  nasal_vowel_error: precision=0.5417 recall=0.4643 f1=0.5000
+  r_error: precision=0.5417 recall=0.5417 f1=0.5417
+  devoicing_of_voiced_consonants: precision=0.5556 recall=0.3846 f1=0.4545
+  mispronunciation: precision=0.6800 recall=0.4595 f1=0.5484
+  liaison_enchainement_error: precision=0.6818 recall=0.4545 f1=0.5455
+  final_consonant_omission: precision=0.6190 recall=0.3611 f1=0.4561
+  omission: precision=0.1667 recall=0.3000 f1=0.2143
+  substitution: precision=0.2857 recall=0.3636 f1=0.3200
+  long_pause: precision=0.3810 recall=0.6154 f1=0.4706
+  repetition: precision=0.1111 recall=0.1250 f1=0.1176
+
+temporal_fusion_logreg_oversample_thresholds=[0.1, 0.15000000000000002, 0.1, 0.20000000000000004, 0.1, 0.1, 0.20000000000000004, 0.5500000000000002, 0.45000000000000007, 0.20000000000000004]
+[temporal_fusion_logreg_oversample_tuned] macro_f1=0.5124 micro_f1=0.5650 weak_avg_f1=0.3508
+  nasal_vowel_error: precision=0.5135 recall=0.6786 f1=0.5846
+  r_error: precision=0.5862 recall=0.7083 f1=0.6415
+  devoicing_of_voiced_consonants: precision=0.4667 recall=0.5385 f1=0.5000
+  mispronunciation: precision=0.7333 recall=0.5946 f1=0.6567
+  liaison_enchainement_error: precision=0.6250 recall=0.6061 f1=0.6154
+  final_consonant_omission: precision=0.7222 recall=0.7222 f1=0.7222
+  omission: precision=0.2593 recall=0.7000 f1=0.3784
+  substitution: precision=0.3636 recall=0.3636 f1=0.3636
+  long_pause: precision=0.3810 recall=0.6154 f1=0.4706
+  repetition: precision=0.1538 recall=0.2500 f1=0.1905
+
+[temporal_fusion_rf_oversample_default] macro_f1=0.3001 micro_f1=0.4687 weak_avg_f1=0.0000
+  nasal_vowel_error: precision=0.5625 recall=0.3214 f1=0.4091
+  r_error: precision=0.7500 recall=0.3750 f1=0.5000
+  devoicing_of_voiced_consonants: precision=0.5000 recall=0.5385 f1=0.5185
+  mispronunciation: precision=0.6250 recall=0.6757 f1=0.6494
+  liaison_enchainement_error: precision=0.5556 recall=0.1515 f1=0.2381
+  final_consonant_omission: precision=0.7059 recall=0.6667 f1=0.6857
+  omission: precision=0.0000 recall=0.0000 f1=0.0000
+  substitution: precision=0.0000 recall=0.0000 f1=0.0000
+  long_pause: precision=0.0000 recall=0.0000 f1=0.0000
+  repetition: precision=0.0000 recall=0.0000 f1=0.0000
+
+temporal_fusion_rf_oversample_thresholds=[0.1, 0.40000000000000013, 0.40000000000000013, 0.1, 0.30000000000000004, 0.45000000000000007, 0.20000000000000004, 0.1, 0.3500000000000001, 0.30000000000000004]
+[temporal_fusion_rf_oversample_tuned] macro_f1=0.5815 micro_f1=0.6332 weak_avg_f1=0.3729
+  nasal_vowel_error: precision=0.5000 recall=1.0000 f1=0.6667
+  r_error: precision=0.5455 recall=0.7500 f1=0.6316
+  devoicing_of_voiced_consonants: precision=0.5000 recall=0.9231 f1=0.6486
+  mispronunciation: precision=0.6607 recall=1.0000 f1=0.7957
+  liaison_enchainement_error: precision=0.6400 recall=0.9697 f1=0.7711
+  final_consonant_omission: precision=0.7083 recall=0.9444 f1=0.8095
+  omission: precision=0.1923 recall=1.0000 f1=0.3226
+  substitution: precision=0.2045 recall=0.8182 f1=0.3273
+  long_pause: precision=0.4118 recall=0.5385 f1=0.4667
+  repetition: precision=0.3750 recall=0.3750 f1=0.3750
+
+best_overall=temporal_fusion_rf_oversample_tuned macro_f1=0.5815
+best_weak=temporal_only_logreg_oversample_tuned weak_avg_f1=0.4158

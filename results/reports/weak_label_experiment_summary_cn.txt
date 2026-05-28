@@ -1,0 +1,16 @@
+差标签专项实验中文总结
+
+专项最优模型: embedding_only_logreg_oversample_tuned
+专项最优弱标签平均 F1: 0.4118
+整体最优模型: embedding_only_rf_oversample_tuned
+整体最优 Macro-F1: 0.5900
+
+前 8 组实验结果:
+- embedding_only_logreg_oversample_tuned: 弱标签平均 F1=0.4118, 整体 Macro-F1=0.5880
+- embedding_only_linearsvc_oversample_tuned: 弱标签平均 F1=0.4071, 整体 Macro-F1=0.5889
+- embedding_only_rf_oversample_tuned: 弱标签平均 F1=0.3910, 整体 Macro-F1=0.5900
+- fusion_rf_oversample_tuned: 弱标签平均 F1=0.3798, 整体 Macro-F1=0.5809
+- fusion_linearsvc_oversample_tuned: 弱标签平均 F1=0.3683, 整体 Macro-F1=0.5805
+- embedding_only_logreg_oversample_default: 弱标签平均 F1=0.3627, 整体 Macro-F1=0.4733
+- embedding_only_extratrees_oversample_tuned: 弱标签平均 F1=0.3519, 整体 Macro-F1=0.5729
+- fusion_extratrees_oversample_tuned: 弱标签平均 F1=0.3297, 整体 Macro-F1=0.5623

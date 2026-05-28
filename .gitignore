@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.exe
+*.spec
+
+# Large raw data and models
+data/voice/
+TE_2/
+models/
+*.wav
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Logs and temporary outputs
+*.log
+tmp/
+temp/
+
+# Optional local caches
+.cache/
+.pytest_cache/
+__pycache__/

@@ -1,0 +1,15 @@
+group_1
+count=100
+bucket_1: count=20, avg_score=0.1127
+bucket_2: count=20, avg_score=0.2899
+bucket_3: count=20, avg_score=0.3933
+bucket_4: count=20, avg_score=0.5555
+bucket_5: count=20, avg_score=0.7212
+
+group_2
+count=100
+bucket_1: count=20, avg_score=0.1298
+bucket_2: count=20, avg_score=0.2851
+bucket_3: count=20, avg_score=0.3797
+bucket_4: count=20, avg_score=0.5484
+bucket_5: count=20, avg_score=0.7433

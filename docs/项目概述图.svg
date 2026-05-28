@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <style>
+      .bg { fill: #f7fbff; }
+      .title { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 42px; font-weight: 800; fill: #0b1220; }
+      .subtitle { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #475569; }
+      .panel { fill: #ffffff; stroke: #15539d; stroke-width: 2.5; rx: 8; }
+      .panel-head { fill: #15539d; }
+      .panel-title { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 20px; font-weight: 800; fill: white; }
+      .box { fill: #f8fbff; stroke: #2563ad; stroke-width: 1.8; rx: 7; }
+      .box-green { fill: #f4fbf3; stroke: #399447; stroke-width: 1.7; rx: 7; }
+      .box-orange { fill: #fff8ee; stroke: #d98218; stroke-width: 1.7; rx: 7; }
+      .box-purple { fill: #fbf7ff; stroke: #7c4db3; stroke-width: 1.7; rx: 7; }
+      .box-red { fill: #fff7f5; stroke: #d85a3a; stroke-width: 1.7; rx: 7; }
+      .dash { fill: #fbfdff; stroke: #2563ad; stroke-width: 1.6; stroke-dasharray: 5 4; rx: 7; }
+      .small { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 13px; fill: #1f2937; }
+      .txt { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 15px; fill: #111827; }
+      .txtb { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #111827; }
+      .mini { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .num { fill: #15539d; }
+      .numtxt { font-family: Arial, sans-serif; font-size: 21px; font-weight: 800; fill: white; }
+      .arrow { stroke: #111827; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .arrow-blue { stroke: #2563ad; stroke-width: 2; fill: none; marker-end: url(#arrowBlue); }
+      .arrow-dash { stroke: #64748b; stroke-width: 1.7; stroke-dasharray: 6 5; fill: none; marker-end: url(#arrowGray); }
+      .result { font-family: "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; font-size: 19px; font-weight: 800; fill: #0f3e7a; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111827"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563ad"/>
+    </marker>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <linearGradient id="wave" x1="0" x2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1000"/>
+  <text class="title" x="800" y="48" text-anchor="middle">法语朗读智能评分与错误诊断项目：模型架构与训练流程总览</text>
+  <text class="subtitle" x="800" y="80" text-anchor="middle">基于 wav2vec2 + 文本对齐 + 声学/节奏特征的多标签错误识别与三维评分回归</text>
+
+  <!-- A panel -->
+  <rect class="panel" x="16" y="98" width="420" height="755"/>
+  <rect class="panel-head" x="16" y="98" width="420" height="38" rx="8"/>
+  <text class="panel-title" x="226" y="123" text-anchor="middle">A. 数据预处理与标注集构建</text>
+
+  <g transform="translate(32 154)">
+    <rect class="num" x="0" y="0" width="32" height="40" rx="7"/><text class="numtxt" x="16" y="27" text-anchor="middle">1</text>
+    <rect class="box" x="42" y="0" width="150" height="40"/><text class="txtb" x="117" y="25" text-anchor="middle">原始朗读数据</text>
+    <rect x="212" y="0" width="45" height="40" rx="4" fill="#d9e2ec" stroke="#94a3b8"/>
+    <path d="M218 28 C226 8, 235 36, 244 16 S254 28, 258 12" stroke="#475569" fill="none" stroke-width="2"/>
+    <rect x="266" y="0" width="45" height="40" rx="4" fill="#e5e7eb" stroke="#94a3b8"/>
+    <circle cx="280" cy="15" r="5" fill="#64748b"/><circle cx="296" cy="25" r="6" fill="#94a3b8"/>
+    <text class="mini" x="326" y="25">wav + txt</text>
+
+    <line class="arrow-blue" x1="117" y1="45" x2="117" y2="72"/>
+    <rect class="num" x="0" y="72" width="32" height="40" rx="7"/><text class="numtxt" x="16" y="99" text-anchor="middle">2</text>
+    <rect class="box" x="42" y="72" width="150" height="40"/><text class="txtb" x="117" y="97" text-anchor="middle">ASR 推理结果</text>
+    <rect class="dash" x="212" y="72" width="160" height="40"/>
+    <text class="mini" x="224" y="96">hypothesis / speaker / text_id</text>
+
+    <line class="arrow-blue" x1="117" y1="117" x2="117" y2="144"/>
+    <rect class="num" x="0" y="144" width="32" height="40" rx="7"/><text class="numtxt" x="16" y="171" text-anchor="middle">3</text>
+    <rect class="box" x="42" y="144" width="150" height="40"/><text class="txtb" x="117" y="169" text-anchor="middle">均衡抽样</text>
+    <text class="small" x="212" y="159">按质量分 5 桶抽样</text>
+    <text class="small" x="212" y="179">group1/group2 各 100 条</text>
+
+    <line class="arrow-blue" x1="117" y1="189" x2="117" y2="216"/>
+    <rect class="num" x="0" y="216" width="32" height="40" rx="7"/><text class="numtxt" x="16" y="243" text-anchor="middle">4</text>
+    <rect class="box-green" x="42" y="216" width="150" height="40"/><text class="txtb" x="117" y="241" text-anchor="middle">人工标注工具</text>
+    <text class="small" x="212" y="231">FrenchAudioLabeler</text>
+    <text class="small" x="212" y="251">播放 / 勾选 / 保存 CSV</text>
+
+    <line class="arrow-blue" x1="117" y1="261" x2="117" y2="288"/>
+    <rect class="num" x="0" y="288" width="32" height="40" rx="7"/><text class="numtxt" x="16" y="315" text-anchor="middle">5</text>
+    <rect class="box-orange" x="42" y="288" width="150" height="40"/><text class="txtb" x="117" y="313" text-anchor="middle">三维评分</text>
+    <text class="small" x="212" y="304">accuracy / fluency_order</text>
+    <text class="small" x="212" y="324">smoothness，0-5 分</text>
+
+    <line class="arrow-blue" x1="117" y1="333" x2="117" y2="360"/>
+    <rect class="num" x="0" y="360" width="32" height="40" rx="7"/><text class="numtxt" x="16" y="387" text-anchor="middle">6</text>
+    <rect class="box-purple" x="42" y="360" width="150" height="40"/><text class="txtb" x="117" y="385" text-anchor="middle">10 类错误标签</text>
+    <text class="small" x="212" y="375">发音 / 联诵 / 漏读</text>
+    <text class="small" x="212" y="395">替换 / 长停顿 / 重复</text>
+
+    <line class="arrow-blue" x1="117" y1="405" x2="117" y2="432"/>
+    <rect class="num" x="0" y="432" width="32" height="40" rx="7"/><text class="numtxt" x="16" y="459" text-anchor="middle">7</text>
+    <rect class="box-green" x="42" y="432" width="150" height="40"/><text class="txtb" x="117" y="457" text-anchor="middle">训练数据集</text>
+    <text class="small" x="212" y="447">training_dataset.csv</text>
+    <text class="small" x="212" y="467">200 条 / 54 位说话人</text>
+
+    <line class="arrow-blue" x1="117" y1="477" x2="117" y2="504"/>
+    <rect class="num" x="0" y="504" width="32" height="40" rx="7"/><text class="numtxt" x="16" y="531" text-anchor="middle">8</text>
+    <rect class="box-red" x="42" y="504" width="150" height="40"/><text class="txtb" x="117" y="529" text-anchor="middle">候选池补标</text>
+    <text class="small" x="212" y="519">weak_label_candidate_pool</text>
+    <text class="small" x="212" y="539">1477 条弱标签候选</text>
+
+    <rect class="dash" x="8" y="582" width="364" height="48"/>
+    <text class="small" x="190" y="602" text-anchor="middle">脚本：build_balanced_samples.py / audio_labeler_desktop.py</text>
+    <text class="small" x="190" y="622" text-anchor="middle">train_error_baselines.py / build_weak_label_candidate_pool.py</text>
+  </g>
+
+  <!-- B panel -->
+  <rect class="panel" x="452" y="98" width="565" height="755"/>
+  <rect class="panel-head" x="452" y="98" width="565" height="38" rx="8"/>
+  <text class="panel-title" x="735" y="123" text-anchor="middle">B. 特征体系与 Selective Fusion 主体模型</text>
+
+  <g transform="translate(472 154)">
+    <rect class="box-green" x="0" y="0" width="155" height="76"/>
+    <text class="txtb" x="78" y="24" text-anchor="middle">音频波形</text>
+    <path d="M22 52 C35 18, 48 65, 62 33 S90 57, 104 25 S125 62, 139 36" stroke="#2563ad" fill="none" stroke-width="3"/>
+    <text class="mini" x="78" y="68" text-anchor="middle">16k mono, max 15s</text>
+
+    <rect class="box-orange" x="205" y="0" width="155" height="76"/>
+    <text class="txtb" x="282" y="24" text-anchor="middle">参考文本 + ASR</text>
+    <text class="small" x="224" y="50">reference_text</text>
+    <text class="small" x="224" y="68">hypothesis_text</text>
+
+    <rect class="box-purple" x="410" y="0" width="115" height="76"/>
+    <text class="txtb" x="468" y="24" text-anchor="middle">标注标签</text>
+    <text class="small" x="430" y="50">10 labels</text>
+    <text class="small" x="430" y="68">3 scores</text>
+
+    <line class="arrow" x1="78" y1="82" x2="78" y2="121"/>
+    <rect class="box" x="0" y="122" width="155" height="74"/>
+    <text class="txtb" x="78" y="147" text-anchor="middle">wav2vec2 Encoder</text>
+    <text class="small" x="16" y="171">large-xlsr-53-french</text>
+    <text class="small" x="16" y="189">hidden states mean pooling</text>
+
+    <line class="arrow" x1="78" y1="202" x2="78" y2="239"/>
+    <rect class="box" x="0" y="240" width="155" height="54"/>
+    <text class="txtb" x="78" y="264" text-anchor="middle">PCA 降维</text>
+    <text class="small" x="50" y="284">EMB_DIM = 32</text>
+
+    <line class="arrow" x1="282" y1="82" x2="282" y2="121"/>
+    <rect class="box-orange" x="190" y="122" width="185" height="96"/>
+    <text class="txtb" x="282" y="146" text-anchor="middle">文本对齐特征</text>
+    <text class="small" x="207" y="170">SequenceMatcher 编辑路径</text>
+    <text class="small" x="207" y="190">delete / insert / replace</text>
+    <text class="small" x="207" y="210">tok_delete_ratio 等</text>
+
+    <line class="arrow" x1="468" y1="82" x2="468" y2="121"/>
+    <rect class="box-green" x="400" y="122" width="135" height="96"/>
+    <text class="txtb" x="468" y="146" text-anchor="middle">声学节奏特征</text>
+    <text class="small" x="414" y="170">silence_ratio</text>
+    <text class="small" x="414" y="190">pause_density</text>
+    <text class="small" x="414" y="210">tempo_gap / repeat</text>
+
+    <line class="arrow-blue" x1="78" y1="301" x2="78" y2="340"/>
+    <line class="arrow-blue" x1="282" y1="225" x2="235" y2="340"/>
+    <line class="arrow-blue" x1="468" y1="225" x2="380" y2="340"/>
+
+    <rect class="box" x="38" y="340" width="455" height="210"/>
+    <text class="result" x="265" y="370" text-anchor="middle">Selective Fusion：按标签性质选择特征与模型</text>
+
+    <rect class="box-green" x="64" y="395" width="130" height="78"/>
+    <text class="txtb" x="129" y="418" text-anchor="middle">发音类 6 标签</text>
+    <text class="mini" x="82" y="441">embedding + scalar</text>
+    <text class="mini" x="82" y="461">Random Forest</text>
+
+    <rect class="box-orange" x="208" y="395" width="130" height="78"/>
+    <text class="txtb" x="273" y="418" text-anchor="middle">内容类 2 标签</text>
+    <text class="mini" x="226" y="441">embedding + align</text>
+    <text class="mini" x="226" y="461">Logistic Reg.</text>
+
+    <rect class="box-purple" x="352" y="395" width="118" height="78"/>
+    <text class="txtb" x="411" y="418" text-anchor="middle">流畅类 2 标签</text>
+    <text class="mini" x="365" y="441">embedding + tempo</text>
+    <text class="mini" x="365" y="461">Logistic Reg.</text>
+
+    <path class="arrow-dash" d="M129 477 L129 515 L265 515"/>
+    <path class="arrow-dash" d="M273 477 L273 515"/>
+    <path class="arrow-dash" d="M411 477 L411 515 L281 515"/>
+    <rect class="dash" x="182" y="498" width="166" height="38"/>
+    <text class="txtb" x="265" y="522" text-anchor="middle">逐标签阈值调优</text>
+
+    <line class="arrow" x1="265" y1="556" x2="265" y2="594"/>
+    <rect class="box-red" x="105" y="595" width="320" height="54"/>
+    <text class="txtb" x="265" y="619" text-anchor="middle">输出：10 类错误标签 + 预测置信度</text>
+    <text class="small" x="265" y="640" text-anchor="middle">Macro-F1 = 0.6021，弱标签平均 F1 = 0.4269</text>
+
+    <rect class="dash" x="12" y="675" width="506" height="42"/>
+    <text class="small" x="265" y="701" text-anchor="middle">脚本：train_wav2vec_baseline.py / train_selective_fusion.py</text>
+  </g>
+
+  <!-- C panel -->
+  <rect class="panel" x="1034" y="98" width="550" height="365"/>
+  <rect class="panel-head" x="1034" y="98" width="550" height="38" rx="8"/>
+  <text class="panel-title" x="1309" y="123" text-anchor="middle">C. 训练流程与评估策略</text>
+
+  <g transform="translate(1058 152)">
+    <rect class="box" x="0" y="0" width="150" height="32"/><text class="txtb" x="75" y="22" text-anchor="middle">读取训练集</text>
+    <line class="arrow" x1="75" y1="34" x2="75" y2="56"/>
+    <rect class="box-green" x="0" y="58" width="150" height="32"/><text class="txtb" x="75" y="80" text-anchor="middle">按说话人划分</text>
+    <line class="arrow" x1="75" y1="92" x2="75" y2="114"/>
+    <rect class="box-orange" x="0" y="116" width="150" height="32"/><text class="txtb" x="75" y="138" text-anchor="middle">特征矩阵构建</text>
+    <line class="arrow" x1="75" y1="150" x2="75" y2="172"/>
+    <rect class="box" x="0" y="174" width="150" height="32"/><text class="txtb" x="75" y="196" text-anchor="middle">逐标签二分类</text>
+    <line class="arrow" x1="75" y1="208" x2="75" y2="230"/>
+    <rect class="box-purple" x="0" y="232" width="150" height="32"/><text class="txtb" x="75" y="254" text-anchor="middle">弱标签过采样</text>
+    <line class="arrow" x1="75" y1="266" x2="75" y2="288"/>
+    <rect class="box-green" x="0" y="290" width="150" height="32"/><text class="txtb" x="75" y="312" text-anchor="middle">阈值搜索 + 评估</text>
+
+    <rect class="dash" x="185" y="0" width="318" height="155"/>
+    <text class="txtb" x="344" y="25" text-anchor="middle">实验数据与训练配置</text>
+    <text class="small" x="205" y="52">• rows = 200，train = 144，test = 56</text>
+    <text class="small" x="205" y="76">• speaker-level GroupShuffleSplit</text>
+    <text class="small" x="205" y="100">• wav2vec2 embedding + PCA(32)</text>
+    <text class="small" x="205" y="124">• RF: n_estimators=300, max_depth=8</text>
+    <text class="small" x="205" y="148">• LogReg: class_weight=balanced</text>
+
+    <rect class="dash" x="185" y="178" width="318" height="144"/>
+    <text class="txtb" x="344" y="203" text-anchor="middle">核心评估指标</text>
+    <text class="small" x="205" y="230">• 多标签：Precision / Recall / F1</text>
+    <text class="small" x="205" y="254">• 总体：Macro-F1 / Micro-F1</text>
+    <text class="small" x="205" y="278">• 弱标签：omission / substitution</text>
+    <text class="small" x="225" y="302">long_pause / repetition 平均 F1</text>
+  </g>
+
+  <!-- D panel -->
+  <rect class="panel" x="1034" y="482" width="550" height="371"/>
+  <rect class="panel-head" x="1034" y="482" width="550" height="38" rx="8"/>
+  <text class="panel-title" x="1309" y="507" text-anchor="middle">D. 评分回归与结果输出配置</text>
+
+  <g transform="translate(1058 538)">
+    <rect class="box" x="0" y="0" width="502" height="70"/>
+    <rect x="14" y="16" width="42" height="42" rx="8" fill="#15539d"/>
+    <text x="35" y="46" text-anchor="middle" font-size="28" fill="white" font-family="Arial">Σ</text>
+    <text class="txtb" x="80" y="25">三维评分回归目标</text>
+    <text class="small" x="80" y="49">accuracy_score / fluency_order_score / smoothness_score</text>
+
+    <rect class="box-green" x="0" y="86" width="502" height="80"/>
+    <rect x="14" y="105" width="42" height="42" rx="8" fill="#399447"/>
+    <text x="35" y="134" text-anchor="middle" font-size="24" fill="white" font-family="Arial">f</text>
+    <text class="txtb" x="80" y="112">回归特征配置</text>
+    <text class="small" x="80" y="136">wav2vec2 embedding + WER/CER + 词重合 + 删除/替换比例</text>
+    <text class="small" x="80" y="156">静音率 / 停顿密度 / tempo_gap / 重复比例等节奏特征</text>
+
+    <rect class="box-orange" x="0" y="172" width="502" height="80"/>
+    <rect x="14" y="191" width="42" height="42" rx="8" fill="#d98218"/>
+    <text x="35" y="220" text-anchor="middle" font-size="22" fill="white" font-family="Arial">M</text>
+    <text class="txtb" x="80" y="198">模型与指标</text>
+    <text class="small" x="80" y="222">Ridge / ElasticNet / SVR-RBF / RF / ExtraTrees / HGB</text>
+    <text class="small" x="80" y="242">评估：MAE、RMSE、QWK；预测值四舍五入并裁剪到 0-5</text>
+
+    <rect class="box-purple" x="0" y="260" width="502" height="54"/>
+    <text class="txtb" x="24" y="284">当前结论：</text>
+    <text class="small" x="118" y="284">评分任务更适合回归，不适合现阶段直接做 6 分类。</text>
+    <text class="small" x="24" y="308">最佳 MAE 约：accuracy 0.86，fluency 0.90，smoothness 0.87。</text>
+  </g>
+
+  <!-- bottom conclusion -->
+  <rect class="panel" x="16" y="872" width="1568" height="96"/>
+  <circle cx="74" cy="920" r="34" fill="#15539d"/>
+  <path d="M62 914 C62 900, 86 900, 86 914 C86 923, 78 927, 78 936 L70 936 C70 927, 62 923, 62 914 Z" fill="none" stroke="white" stroke-width="3"/>
+  <line x1="66" y1="945" x2="82" y2="945" stroke="white" stroke-width="3"/>
+  <line x1="70" y1="952" x2="78" y2="952" stroke="white" stroke-width="3"/>
+  <text class="result" x="126" y="912">核心结论：</text>
+  <text class="txtb" x="232" y="912">本项目形成“数据抽样与标注 → wav2vec2 深度表征 → 文本/声学/节奏特征融合 → 多标签错误识别 + 评分回归”的完整研究闭环。</text>
+  <text class="txt" x="126" y="942">当前最优错误识别方案为 Selective Fusion，适合优先作为法语朗读教学中的辅助诊断工具；漏读、替换、长停顿和重复仍需通过补标与细粒度时序建模继续提升。</text>
+</svg>

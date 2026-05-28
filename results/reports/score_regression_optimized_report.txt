@@ -1,0 +1,38 @@
+rows=200 train=144 test=56
+baseline_reference
+  accuracy_score: best_mae=0.8627 best_qwk=0.2827
+  fluency_order_score: best_mae=0.9003 best_qwk=0.2415
+  smoothness_score: best_mae=0.8701 best_qwk=0.3040
+
+[accuracy_score] optimized_regression
+  ridge: MAE=1.2377 RMSE=1.6929 QWK=0.0311
+  elastic: MAE=1.2193 RMSE=1.6515 QWK=0.0131
+  svr_rbf: MAE=0.9973 RMSE=1.2869 QWK=0.0282
+  rf_reg: MAE=0.9289 RMSE=1.1805 QWK=0.2456
+  et_reg: MAE=0.9170 RMSE=1.1832 QWK=0.1253
+  hgb_reg: MAE=0.9974 RMSE=1.3035 QWK=0.1201
+  best_model=et_reg
+  delta_mae_vs_baseline=+0.0543
+  delta_qwk_vs_baseline=-0.1574
+
+[fluency_order_score] optimized_regression
+  ridge: MAE=1.2596 RMSE=1.6687 QWK=0.0152
+  elastic: MAE=1.2321 RMSE=1.6301 QWK=0.0111
+  svr_rbf: MAE=0.9662 RMSE=1.3023 QWK=-0.0719
+  rf_reg: MAE=0.9455 RMSE=1.2413 QWK=0.0267
+  et_reg: MAE=0.9298 RMSE=1.2292 QWK=0.0070
+  hgb_reg: MAE=1.1775 RMSE=1.4962 QWK=-0.1548
+  best_model=et_reg
+  delta_mae_vs_baseline=+0.0295
+  delta_qwk_vs_baseline=-0.2345
+
+[smoothness_score] optimized_regression
+  ridge: MAE=1.2100 RMSE=1.5390 QWK=0.2170
+  elastic: MAE=1.1907 RMSE=1.5131 QWK=0.2092
+  svr_rbf: MAE=0.9852 RMSE=1.3278 QWK=0.0831
+  rf_reg: MAE=0.9745 RMSE=1.2328 QWK=0.2291
+  et_reg: MAE=0.9907 RMSE=1.2986 QWK=0.1161
+  hgb_reg: MAE=1.0213 RMSE=1.3504 QWK=0.0840
+  best_model=rf_reg
+  delta_mae_vs_baseline=+0.1044
+  delta_qwk_vs_baseline=-0.0749

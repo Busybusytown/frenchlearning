@@ -1,0 +1,23 @@
+rows=200 train=144 test=56
+score_label_correlation_top
+  accuracy_score: omission=-0.362, mispronunciation=-0.351, nasal_vowel_error=-0.315, devoicing_of_voiced_consonants=-0.287, liaison_enchainement_error=-0.244
+  fluency_order_score: omission=-0.385, liaison_enchainement_error=-0.319, mispronunciation=-0.254, devoicing_of_voiced_consonants=-0.246, nasal_vowel_error=-0.208
+  smoothness_score: omission=-0.294, long_pause=-0.293, repetition=-0.207, nasal_vowel_error=-0.206, liaison_enchainement_error=-0.197
+
+[accuracy_score] regression
+  ridge: MAE=0.9612 RMSE=1.2947 QWK=0.2180
+  rf_reg: MAE=0.8627 RMSE=1.1371 QWK=0.2419
+  et_reg: MAE=0.8903 RMSE=1.2119 QWK=0.2827
+  best_regression_model=rf_reg
+
+[fluency_order_score] regression
+  ridge: MAE=1.0062 RMSE=1.3569 QWK=0.1605
+  rf_reg: MAE=0.9003 RMSE=1.2034 QWK=0.2031
+  et_reg: MAE=0.9430 RMSE=1.2784 QWK=0.2415
+  best_regression_model=rf_reg
+
+[smoothness_score] regression
+  ridge: MAE=0.8701 RMSE=1.2667 QWK=0.3040
+  rf_reg: MAE=0.9497 RMSE=1.2188 QWK=0.2505
+  et_reg: MAE=0.9366 RMSE=1.2688 QWK=0.2349
+  best_regression_model=ridge

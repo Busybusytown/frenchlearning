@@ -1,0 +1,15 @@
+candidate_rows=1477
+top_pool_recommendation
+- 建议优先从 combined_risk 前 50 条里抽查
+- 再分别从 omission/substitution/repetition 风险最高样本里补足专项正例
+
+top_5_combined
+- data\TR19-27_slice\TR_S23_T11_R01\TR_S23_T11_R01_0004.wav | combined=1.889 | omission=0.849 | substitution=0.132 | repetition=0.227
+- data\TR19-27_slice\TR_S24_T12_R01\TR_S24_T12_R01_0000.wav | combined=1.875 | omission=0.331 | substitution=0.628 | repetition=0.292
+- data\TR28-35_slice\TR_S35_T09_R01\TR_S35_T09_R01_0005.wav | combined=1.861 | omission=0.000 | substitution=0.986 | repetition=0.083
+- data\TR1-8_slice\TR_S04_T06_R01\TR_S04_T06_R01_0001.wav | combined=1.805 | omission=0.000 | substitution=0.982 | repetition=0.059
+- data\TR28-35_slice\TR_S32_T06_R01\TR_S32_T06_R01_0006.wav | combined=1.791 | omission=0.915 | substitution=0.048 | repetition=0.138
+
+top_omission_30=30
+top_substitution_30=30
+top_repetition_30=30

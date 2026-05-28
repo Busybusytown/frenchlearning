@@ -1,0 +1,43 @@
+rows=200 train=144 test=56
+baseline_reference
+  omission_f1=0.3333
+  substitution_f1=0.4706
+  long_pause_f1=0.4898
+  repetition_f1=0.4138
+
+[omission]
+  align_only+logreg: precision=0.1887 recall=1.0000 f1=0.3175 threshold=0.25
+  align_only+svc_rbf: precision=0.1786 recall=1.0000 f1=0.3030 threshold=0.10
+  emb_plus_align+logreg: precision=0.2400 recall=0.6000 f1=0.3429 threshold=0.50
+  emb_plus_align+svc_rbf: precision=0.1951 recall=0.8000 f1=0.3137 threshold=0.10
+  best=emb_plus_align+logreg precision=0.2400 recall=0.6000 f1=0.3429 threshold=0.50
+  delta_vs_baseline=+0.0096
+  reach_0.60=no
+
+[substitution]
+  align_only+logreg: precision=0.2963 recall=0.7273 f1=0.4211 threshold=0.50
+  align_only+svc_rbf: precision=0.3000 recall=0.5455 f1=0.3871 threshold=0.45
+  emb_plus_align+logreg: precision=0.4545 recall=0.4545 f1=0.4545 threshold=0.80
+  emb_plus_align+svc_rbf: precision=0.0000 recall=0.0000 f1=0.0000 threshold=0.10
+  best=emb_plus_align+logreg precision=0.4545 recall=0.4545 f1=0.4545 threshold=0.80
+  delta_vs_baseline=-0.0161
+  reach_0.60=no
+
+[long_pause]
+  fluency_only+logreg: precision=0.2727 recall=0.9231 f1=0.4211 threshold=0.20
+  fluency_only+svc_rbf: precision=0.2941 recall=0.7692 f1=0.4255 threshold=0.30
+  emb_plus_fluency+logreg: precision=0.2889 recall=1.0000 f1=0.4483 threshold=0.10
+  emb_plus_fluency+svc_rbf: precision=0.3125 recall=0.3846 f1=0.3448 threshold=0.10
+  best=emb_plus_fluency+logreg precision=0.2889 recall=1.0000 f1=0.4483 threshold=0.10
+  delta_vs_baseline=-0.0415
+  reach_0.60=no
+
+[repetition]
+  fluency_only+logreg: precision=0.2632 recall=0.6250 f1=0.3704 threshold=0.65
+  fluency_only+svc_rbf: precision=0.1818 recall=0.5000 f1=0.2667 threshold=0.45
+  emb_plus_fluency+logreg: precision=0.2222 recall=0.7500 f1=0.3429 threshold=0.50
+  emb_plus_fluency+svc_rbf: precision=0.0000 recall=0.0000 f1=0.0000 threshold=0.10
+  best=fluency_only+logreg precision=0.2632 recall=0.6250 f1=0.3704 threshold=0.65
+  delta_vs_baseline=-0.0434
+  reach_0.60=no
+

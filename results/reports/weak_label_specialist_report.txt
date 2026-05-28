@@ -1,0 +1,29 @@
+rows=200 train=144 test=56
+baseline_reference
+  weak_best_avg_f1=0.4118 (embedding_only_logreg_oversample_tuned)
+
+[omission] zh=漏读
+  positives_total=55 positives_train=45 positives_test=10
+  default precision=0.2353 recall=0.4000 f1=0.2963
+  tuned_threshold=0.75
+  tuned precision=0.3333 recall=0.4000 f1=0.3636
+
+[substitution] zh=替换成别的词
+  positives_total=25 positives_train=14 positives_test=11
+  default precision=0.3333 recall=0.5455 f1=0.4138
+  tuned_threshold=0.35
+  tuned precision=0.3478 recall=0.7273 f1=0.4706
+
+[long_pause] zh=明显长停顿
+  positives_total=51 positives_train=38 positives_test=13
+  default precision=0.3182 recall=0.5385 f1=0.4000
+  tuned_threshold=0.15
+  tuned precision=0.2791 recall=0.9231 f1=0.4286
+
+[repetition] zh=自我修正与重复
+  positives_total=24 positives_train=16 positives_test=8
+  default precision=0.1250 recall=0.2500 f1=0.1667
+  tuned_threshold=0.35
+  tuned precision=0.2727 recall=0.7500 f1=0.4000
+
+specialist_weak_avg_f1=0.4157

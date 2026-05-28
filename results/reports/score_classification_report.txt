@@ -1,0 +1,20 @@
+rows=200 train=144 test=56
+score_label_correlation_top
+  accuracy_score: omission=-0.362, mispronunciation=-0.351, nasal_vowel_error=-0.315, devoicing_of_voiced_consonants=-0.287, liaison_enchainement_error=-0.244
+  fluency_order_score: omission=-0.385, liaison_enchainement_error=-0.319, mispronunciation=-0.254, devoicing_of_voiced_consonants=-0.246, nasal_vowel_error=-0.208
+  smoothness_score: omission=-0.294, long_pause=-0.293, repetition=-0.207, nasal_vowel_error=-0.206, liaison_enchainement_error=-0.197
+
+[accuracy_score] classification
+  logreg_cls: Accuracy=0.3750 Macro-F1=0.2814 QWK=0.1792
+  rf_cls: Accuracy=0.3214 Macro-F1=0.1675 QWK=0.1623
+  best_classification_model=logreg_cls
+
+[fluency_order_score] classification
+  logreg_cls: Accuracy=0.2679 Macro-F1=0.1503 QWK=0.1212
+  rf_cls: Accuracy=0.3571 Macro-F1=0.1179 QWK=0.1492
+  best_classification_model=logreg_cls
+
+[smoothness_score] classification
+  logreg_cls: Accuracy=0.3214 Macro-F1=0.2088 QWK=0.1302
+  rf_cls: Accuracy=0.2857 Macro-F1=0.1394 QWK=0.1673
+  best_classification_model=logreg_cls
