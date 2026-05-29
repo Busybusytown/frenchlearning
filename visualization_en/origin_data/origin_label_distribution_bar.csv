@@ -1,0 +1,11 @@
+﻿label,label_display,positive_count,negative_count,positive_rate
+nasal_vowel_error,Nasal vowel error,89,111,0.445
+r_error,R pronunciation error,76,124,0.38
+devoicing_of_voiced_consonants,Voiced consonant devoicing,104,96,0.52
+mispronunciation,General mispronunciation,112,88,0.56
+liaison_enchainement_error,Liaison/enchainement error,91,109,0.455
+final_consonant_omission,Final consonant omission,114,86,0.57
+omission,Omission,55,145,0.275
+substitution,Substitution,25,175,0.125
+long_pause,Long pause,51,149,0.255
+repetition,Repetition/self-correction,24,176,0.12

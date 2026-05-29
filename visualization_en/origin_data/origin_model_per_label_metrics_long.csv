@@ -1,0 +1,391 @@
+﻿report_source,method,label,label_display,label_group,precision,recall,f1
+traditional_baseline,logreg,nasal_vowel_error,Nasal vowel error,pronunciation,0.5429,0.6786,0.6032
+traditional_baseline,logreg,r_error,R pronunciation error,pronunciation,0.48,0.5,0.4898
+traditional_baseline,logreg,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4706,0.3077,0.3721
+traditional_baseline,logreg,mispronunciation,General mispronunciation,pronunciation,0.6061,0.5405,0.5714
+traditional_baseline,logreg,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6667,0.4848,0.5614
+traditional_baseline,logreg,final_consonant_omission,Final consonant omission,pronunciation,0.6389,0.6389,0.6389
+traditional_baseline,logreg,omission,Omission,weak,0.1905,0.4,0.2581
+traditional_baseline,logreg,substitution,Substitution,weak,0.125,0.1818,0.1481
+traditional_baseline,logreg,long_pause,Long pause,weak,0.3,0.6923,0.4186
+traditional_baseline,logreg,repetition,Repetition/self-correction,weak,0.1111,0.25,0.1538
+traditional_baseline,rf,nasal_vowel_error,Nasal vowel error,pronunciation,0.4737,0.3214,0.383
+traditional_baseline,rf,r_error,R pronunciation error,pronunciation,0.625,0.2083,0.3125
+traditional_baseline,rf,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5,0.4615,0.48
+traditional_baseline,rf,mispronunciation,General mispronunciation,pronunciation,0.6,0.6486,0.6234
+traditional_baseline,rf,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.5455,0.1818,0.2727
+traditional_baseline,rf,final_consonant_omission,Final consonant omission,pronunciation,0.5897,0.6389,0.6133
+traditional_baseline,rf,omission,Omission,weak,0.25,0.2,0.2222
+traditional_baseline,rf,substitution,Substitution,weak,0.0,0.0,0.0
+traditional_baseline,rf,long_pause,Long pause,weak,0.3333,0.1538,0.2105
+traditional_baseline,rf,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+traditional_baseline,extratrees,nasal_vowel_error,Nasal vowel error,pronunciation,0.5217,0.4286,0.4706
+traditional_baseline,extratrees,r_error,R pronunciation error,pronunciation,0.5556,0.4167,0.4762
+traditional_baseline,extratrees,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4231,0.4231,0.4231
+traditional_baseline,extratrees,mispronunciation,General mispronunciation,pronunciation,0.6486,0.6486,0.6486
+traditional_baseline,extratrees,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6,0.1818,0.2791
+traditional_baseline,extratrees,final_consonant_omission,Final consonant omission,pronunciation,0.6471,0.6111,0.6286
+traditional_baseline,extratrees,omission,Omission,weak,0.125,0.1,0.1111
+traditional_baseline,extratrees,substitution,Substitution,weak,0.0,0.0,0.0
+traditional_baseline,extratrees,long_pause,Long pause,weak,0.2222,0.1538,0.1818
+traditional_baseline,extratrees,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+wav2vec_baseline,scalar_only_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5405,0.7143,0.6154
+wav2vec_baseline,scalar_only_default,r_error,R pronunciation error,pronunciation,0.5,0.5417,0.52
+wav2vec_baseline,scalar_only_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5,0.4615,0.48
+wav2vec_baseline,scalar_only_default,mispronunciation,General mispronunciation,pronunciation,0.5667,0.4595,0.5075
+wav2vec_baseline,scalar_only_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6129,0.5758,0.5938
+wav2vec_baseline,scalar_only_default,final_consonant_omission,Final consonant omission,pronunciation,0.6,0.5833,0.5915
+wav2vec_baseline,scalar_only_default,omission,Omission,weak,0.125,0.3,0.1765
+wav2vec_baseline,scalar_only_default,substitution,Substitution,weak,0.1875,0.2727,0.2222
+wav2vec_baseline,scalar_only_default,long_pause,Long pause,weak,0.2424,0.6154,0.3478
+wav2vec_baseline,scalar_only_default,repetition,Repetition/self-correction,weak,0.1176,0.25,0.16
+wav2vec_baseline,scalar_only_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,1.0,0.6667
+wav2vec_baseline,scalar_only_tuned,r_error,R pronunciation error,pronunciation,0.4792,0.9583,0.6389
+wav2vec_baseline,scalar_only_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4906,1.0,0.6582
+wav2vec_baseline,scalar_only_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+wav2vec_baseline,scalar_only_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.5893,1.0,0.7416
+wav2vec_baseline,scalar_only_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6863,0.9722,0.8046
+wav2vec_baseline,scalar_only_tuned,omission,Omission,weak,0.1786,1.0,0.303
+wav2vec_baseline,scalar_only_tuned,substitution,Substitution,weak,0.2326,0.9091,0.3704
+wav2vec_baseline,scalar_only_tuned,long_pause,Long pause,weak,0.3,0.9231,0.4528
+wav2vec_baseline,scalar_only_tuned,repetition,Repetition/self-correction,weak,0.129,0.5,0.2051
+wav2vec_baseline,embedding_only_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5517,0.5714,0.5614
+wav2vec_baseline,embedding_only_default,r_error,R pronunciation error,pronunciation,0.4348,0.4167,0.4255
+wav2vec_baseline,embedding_only_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5625,0.6923,0.6207
+wav2vec_baseline,embedding_only_default,mispronunciation,General mispronunciation,pronunciation,0.64,0.4324,0.5161
+wav2vec_baseline,embedding_only_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6207,0.5455,0.5806
+wav2vec_baseline,embedding_only_default,final_consonant_omission,Final consonant omission,pronunciation,0.6923,0.5,0.5806
+wav2vec_baseline,embedding_only_default,omission,Omission,weak,0.2,0.5,0.2857
+wav2vec_baseline,embedding_only_default,substitution,Substitution,weak,0.2857,0.5455,0.375
+wav2vec_baseline,embedding_only_default,long_pause,Long pause,weak,0.2917,0.5385,0.3784
+wav2vec_baseline,embedding_only_default,repetition,Repetition/self-correction,weak,0.2222,0.75,0.3429
+wav2vec_baseline,embedding_only_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5192,0.9643,0.675
+wav2vec_baseline,embedding_only_tuned,r_error,R pronunciation error,pronunciation,0.4783,0.9167,0.6286
+wav2vec_baseline,embedding_only_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5208,0.9615,0.6757
+wav2vec_baseline,embedding_only_tuned,mispronunciation,General mispronunciation,pronunciation,0.6596,0.8378,0.7381
+wav2vec_baseline,embedding_only_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6275,0.9697,0.7619
+wav2vec_baseline,embedding_only_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6604,0.9722,0.7865
+wav2vec_baseline,embedding_only_tuned,omission,Omission,weak,0.3333,0.4,0.3636
+wav2vec_baseline,embedding_only_tuned,substitution,Substitution,weak,0.375,0.5455,0.4444
+wav2vec_baseline,embedding_only_tuned,long_pause,Long pause,weak,0.2927,0.9231,0.4444
+wav2vec_baseline,embedding_only_tuned,repetition,Repetition/self-correction,weak,0.2609,0.75,0.3871
+wav2vec_baseline,fusion_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5185,0.5,0.5091
+wav2vec_baseline,fusion_default,r_error,R pronunciation error,pronunciation,0.5238,0.4583,0.4889
+wav2vec_baseline,fusion_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5862,0.6538,0.6182
+wav2vec_baseline,fusion_default,mispronunciation,General mispronunciation,pronunciation,0.5862,0.4595,0.5152
+wav2vec_baseline,fusion_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6562,0.6364,0.6462
+wav2vec_baseline,fusion_default,final_consonant_omission,Final consonant omission,pronunciation,0.75,0.5833,0.6562
+wav2vec_baseline,fusion_default,omission,Omission,weak,0.1923,0.5,0.2778
+wav2vec_baseline,fusion_default,substitution,Substitution,weak,0.2,0.2727,0.2308
+wav2vec_baseline,fusion_default,long_pause,Long pause,weak,0.2381,0.3846,0.2941
+wav2vec_baseline,fusion_default,repetition,Repetition/self-correction,weak,0.1667,0.25,0.2
+wav2vec_baseline,fusion_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5581,0.8571,0.6761
+wav2vec_baseline,fusion_tuned,r_error,R pronunciation error,pronunciation,0.5122,0.875,0.6462
+wav2vec_baseline,fusion_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5208,0.9615,0.6757
+wav2vec_baseline,fusion_tuned,mispronunciation,General mispronunciation,pronunciation,0.6364,0.7568,0.6914
+wav2vec_baseline,fusion_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6222,0.8485,0.7179
+wav2vec_baseline,fusion_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6875,0.9167,0.7857
+wav2vec_baseline,fusion_tuned,omission,Omission,weak,0.2778,0.5,0.3571
+wav2vec_baseline,fusion_tuned,substitution,Substitution,weak,0.2273,0.4545,0.303
+wav2vec_baseline,fusion_tuned,long_pause,Long pause,weak,0.2955,1.0,0.4561
+wav2vec_baseline,fusion_tuned,repetition,Repetition/self-correction,weak,0.1875,0.375,0.25
+weak_label_experiment,embedding_only_logreg_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,0.4643,0.4815
+weak_label_experiment,embedding_only_logreg_oversample_default,r_error,R pronunciation error,pronunciation,0.4615,0.5,0.48
+weak_label_experiment,embedding_only_logreg_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5769,0.5769,0.5769
+weak_label_experiment,embedding_only_logreg_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.6,0.4054,0.4839
+weak_label_experiment,embedding_only_logreg_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6552,0.5758,0.6129
+weak_label_experiment,embedding_only_logreg_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.6875,0.6111,0.6471
+weak_label_experiment,embedding_only_logreg_oversample_default,omission,Omission,weak,0.2083,0.5,0.2941
+weak_label_experiment,embedding_only_logreg_oversample_default,substitution,Substitution,weak,0.3158,0.5455,0.4
+weak_label_experiment,embedding_only_logreg_oversample_default,long_pause,Long pause,weak,0.2727,0.4615,0.3429
+weak_label_experiment,embedding_only_logreg_oversample_default,repetition,Repetition/self-correction,weak,0.2857,0.75,0.4138
+weak_label_experiment,embedding_only_logreg_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5435,0.8929,0.6757
+weak_label_experiment,embedding_only_logreg_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4889,0.9167,0.6377
+weak_label_experiment,embedding_only_logreg_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5526,0.8077,0.6562
+weak_label_experiment,embedding_only_logreg_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6522,0.8108,0.7229
+weak_label_experiment,embedding_only_logreg_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6383,0.9091,0.75
+weak_label_experiment,embedding_only_logreg_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.7111,0.8889,0.7901
+weak_label_experiment,embedding_only_logreg_oversample_tuned,omission,Omission,weak,0.2667,0.4,0.32
+weak_label_experiment,embedding_only_logreg_oversample_tuned,substitution,Substitution,weak,0.3333,0.7273,0.4571
+weak_label_experiment,embedding_only_logreg_oversample_tuned,long_pause,Long pause,weak,0.2955,1.0,0.4561
+weak_label_experiment,embedding_only_logreg_oversample_tuned,repetition,Repetition/self-correction,weak,0.2857,0.75,0.4138
+weak_label_experiment,embedding_only_linearsvc_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5333,0.2857,0.3721
+weak_label_experiment,embedding_only_linearsvc_oversample_default,r_error,R pronunciation error,pronunciation,0.0,0.0,0.0
+weak_label_experiment,embedding_only_linearsvc_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5135,0.7308,0.6032
+weak_label_experiment,embedding_only_linearsvc_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.6522,0.8108,0.7229
+weak_label_experiment,embedding_only_linearsvc_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6,0.0909,0.1579
+weak_label_experiment,embedding_only_linearsvc_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.7241,0.5833,0.6462
+weak_label_experiment,embedding_only_linearsvc_oversample_default,omission,Omission,weak,0.2,0.2,0.2
+weak_label_experiment,embedding_only_linearsvc_oversample_default,substitution,Substitution,weak,0.5,0.1818,0.2667
+weak_label_experiment,embedding_only_linearsvc_oversample_default,long_pause,Long pause,weak,0.0,0.0,0.0
+weak_label_experiment,embedding_only_linearsvc_oversample_default,repetition,Repetition/self-correction,weak,0.5,0.125,0.2
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,1.0,0.6667
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4364,1.0,0.6076
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4815,1.0,0.65
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6,1.0,0.75
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6545,1.0,0.7912
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,omission,Omission,weak,0.2041,1.0,0.339
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,substitution,Substitution,weak,0.4,0.5455,0.4615
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,long_pause,Long pause,weak,0.2826,1.0,0.4407
+weak_label_experiment,embedding_only_linearsvc_oversample_tuned,repetition,Repetition/self-correction,weak,0.2609,0.75,0.3871
+weak_label_experiment,embedding_only_rf_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.4375,0.25,0.3182
+weak_label_experiment,embedding_only_rf_oversample_default,r_error,R pronunciation error,pronunciation,0.6667,0.25,0.3636
+weak_label_experiment,embedding_only_rf_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.561,0.8846,0.6866
+weak_label_experiment,embedding_only_rf_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.5667,0.4595,0.5075
+weak_label_experiment,embedding_only_rf_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.75,0.3636,0.4898
+weak_label_experiment,embedding_only_rf_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.6944,0.6944,0.6944
+weak_label_experiment,embedding_only_rf_oversample_default,omission,Omission,weak,0.1667,0.1,0.125
+weak_label_experiment,embedding_only_rf_oversample_default,substitution,Substitution,weak,0.0,0.0,0.0
+weak_label_experiment,embedding_only_rf_oversample_default,long_pause,Long pause,weak,0.5,0.0769,0.1333
+weak_label_experiment,embedding_only_rf_oversample_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+weak_label_experiment,embedding_only_rf_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5185,1.0,0.6829
+weak_label_experiment,embedding_only_rf_oversample_tuned,r_error,R pronunciation error,pronunciation,0.451,0.9583,0.6133
+weak_label_experiment,embedding_only_rf_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.561,0.8846,0.6866
+weak_label_experiment,embedding_only_rf_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6727,1.0,0.8043
+weak_label_experiment,embedding_only_rf_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6154,0.9697,0.7529
+weak_label_experiment,embedding_only_rf_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6731,0.9722,0.7955
+weak_label_experiment,embedding_only_rf_oversample_tuned,omission,Omission,weak,0.2,0.9,0.3273
+weak_label_experiment,embedding_only_rf_oversample_tuned,substitution,Substitution,weak,0.3333,0.3636,0.3478
+weak_label_experiment,embedding_only_rf_oversample_tuned,long_pause,Long pause,weak,0.2927,0.9231,0.4444
+weak_label_experiment,embedding_only_rf_oversample_tuned,repetition,Repetition/self-correction,weak,0.3158,0.75,0.4444
+weak_label_experiment,embedding_only_extratrees_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,0.2857,0.3636
+weak_label_experiment,embedding_only_extratrees_oversample_default,r_error,R pronunciation error,pronunciation,0.625,0.2083,0.3125
+weak_label_experiment,embedding_only_extratrees_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5319,0.9615,0.6849
+weak_label_experiment,embedding_only_extratrees_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.5909,0.3514,0.4407
+weak_label_experiment,embedding_only_extratrees_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.7,0.4242,0.5283
+weak_label_experiment,embedding_only_extratrees_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.6905,0.8056,0.7436
+weak_label_experiment,embedding_only_extratrees_oversample_default,omission,Omission,weak,0.5,0.1,0.1667
+weak_label_experiment,embedding_only_extratrees_oversample_default,substitution,Substitution,weak,0.0,0.0,0.0
+weak_label_experiment,embedding_only_extratrees_oversample_default,long_pause,Long pause,weak,0.0,0.0,0.0
+weak_label_experiment,embedding_only_extratrees_oversample_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5091,1.0,0.6747
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4364,1.0,0.6076
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5319,0.9615,0.6849
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6727,1.0,0.8043
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6226,1.0,0.7674
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6429,1.0,0.7826
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,omission,Omission,weak,0.1905,0.8,0.3077
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,substitution,Substitution,weak,0.2273,0.9091,0.3636
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,long_pause,Long pause,weak,0.2857,0.9231,0.4364
+weak_label_experiment,embedding_only_extratrees_oversample_tuned,repetition,Repetition/self-correction,weak,0.25,0.375,0.3
+weak_label_experiment,fusion_logreg_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5714,0.5714,0.5714
+weak_label_experiment,fusion_logreg_oversample_default,r_error,R pronunciation error,pronunciation,0.5455,0.5,0.5217
+weak_label_experiment,fusion_logreg_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.6364,0.5385,0.5833
+weak_label_experiment,fusion_logreg_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.5714,0.4324,0.4923
+weak_label_experiment,fusion_logreg_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6207,0.5455,0.5806
+weak_label_experiment,fusion_logreg_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.7,0.5833,0.6364
+weak_label_experiment,fusion_logreg_oversample_default,omission,Omission,weak,0.2083,0.5,0.2941
+weak_label_experiment,fusion_logreg_oversample_default,substitution,Substitution,weak,0.1333,0.1818,0.1538
+weak_label_experiment,fusion_logreg_oversample_default,long_pause,Long pause,weak,0.2333,0.5385,0.3256
+weak_label_experiment,fusion_logreg_oversample_default,repetition,Repetition/self-correction,weak,0.1667,0.25,0.2
+weak_label_experiment,fusion_logreg_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5319,0.8929,0.6667
+weak_label_experiment,fusion_logreg_oversample_tuned,r_error,R pronunciation error,pronunciation,0.475,0.7917,0.5938
+weak_label_experiment,fusion_logreg_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.625,0.7692,0.6897
+weak_label_experiment,fusion_logreg_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.619,0.7027,0.6582
+weak_label_experiment,fusion_logreg_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6304,0.8788,0.7342
+weak_label_experiment,fusion_logreg_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6875,0.9167,0.7857
+weak_label_experiment,fusion_logreg_oversample_tuned,omission,Omission,weak,0.4286,0.3,0.3529
+weak_label_experiment,fusion_logreg_oversample_tuned,substitution,Substitution,weak,0.2381,0.4545,0.3125
+weak_label_experiment,fusion_logreg_oversample_tuned,long_pause,Long pause,weak,0.2368,0.6923,0.3529
+weak_label_experiment,fusion_logreg_oversample_tuned,repetition,Repetition/self-correction,weak,0.1765,0.375,0.24
+weak_label_experiment,fusion_linearsvc_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.6364,0.25,0.359
+weak_label_experiment,fusion_linearsvc_oversample_default,r_error,R pronunciation error,pronunciation,0.4167,0.2083,0.2778
+weak_label_experiment,fusion_linearsvc_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5333,0.6154,0.5714
+weak_label_experiment,fusion_linearsvc_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.6279,0.7297,0.675
+weak_label_experiment,fusion_linearsvc_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.5,0.0909,0.1538
+weak_label_experiment,fusion_linearsvc_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.7241,0.5833,0.6462
+weak_label_experiment,fusion_linearsvc_oversample_default,omission,Omission,weak,0.2857,0.2,0.2353
+weak_label_experiment,fusion_linearsvc_oversample_default,substitution,Substitution,weak,0.1429,0.0909,0.1111
+weak_label_experiment,fusion_linearsvc_oversample_default,long_pause,Long pause,weak,0.0,0.0,0.0
+weak_label_experiment,fusion_linearsvc_oversample_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+weak_label_experiment,fusion_linearsvc_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,1.0,0.6667
+weak_label_experiment,fusion_linearsvc_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4894,0.9583,0.6479
+weak_label_experiment,fusion_linearsvc_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5526,0.8077,0.6562
+weak_label_experiment,fusion_linearsvc_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+weak_label_experiment,fusion_linearsvc_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6458,0.9394,0.7654
+weak_label_experiment,fusion_linearsvc_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6667,1.0,0.8
+weak_label_experiment,fusion_linearsvc_oversample_tuned,omission,Omission,weak,0.2128,1.0,0.3509
+weak_label_experiment,fusion_linearsvc_oversample_tuned,substitution,Substitution,weak,0.25,0.8182,0.383
+weak_label_experiment,fusion_linearsvc_oversample_tuned,long_pause,Long pause,weak,0.2653,1.0,0.4194
+weak_label_experiment,fusion_linearsvc_oversample_tuned,repetition,Repetition/self-correction,weak,0.2353,0.5,0.32
+weak_label_experiment,fusion_rf_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.4762,0.3571,0.4082
+weak_label_experiment,fusion_rf_oversample_default,r_error,R pronunciation error,pronunciation,0.7143,0.4167,0.5263
+weak_label_experiment,fusion_rf_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.525,0.8077,0.6364
+weak_label_experiment,fusion_rf_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.6111,0.5946,0.6027
+weak_label_experiment,fusion_rf_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6923,0.2727,0.3913
+weak_label_experiment,fusion_rf_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.7059,0.6667,0.6857
+weak_label_experiment,fusion_rf_oversample_default,omission,Omission,weak,0.25,0.2,0.2222
+weak_label_experiment,fusion_rf_oversample_default,substitution,Substitution,weak,0.0,0.0,0.0
+weak_label_experiment,fusion_rf_oversample_default,long_pause,Long pause,weak,0.0,0.0,0.0
+weak_label_experiment,fusion_rf_oversample_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+weak_label_experiment,fusion_rf_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,1.0,0.6667
+weak_label_experiment,fusion_rf_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4286,1.0,0.6
+weak_label_experiment,fusion_rf_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5102,0.9615,0.6667
+weak_label_experiment,fusion_rf_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+weak_label_experiment,fusion_rf_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6,1.0,0.75
+weak_label_experiment,fusion_rf_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.7442,0.8889,0.8101
+weak_label_experiment,fusion_rf_oversample_tuned,omission,Omission,weak,0.24,0.6,0.3429
+weak_label_experiment,fusion_rf_oversample_tuned,substitution,Substitution,weak,0.2667,0.7273,0.3902
+weak_label_experiment,fusion_rf_oversample_tuned,long_pause,Long pause,weak,0.2766,1.0,0.4333
+weak_label_experiment,fusion_rf_oversample_tuned,repetition,Repetition/self-correction,weak,0.3333,0.375,0.3529
+weak_label_experiment,fusion_extratrees_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5789,0.3929,0.4681
+weak_label_experiment,fusion_extratrees_oversample_default,r_error,R pronunciation error,pronunciation,0.5455,0.25,0.3429
+weak_label_experiment,fusion_extratrees_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5135,0.7308,0.6032
+weak_label_experiment,fusion_extratrees_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.6129,0.5135,0.5588
+weak_label_experiment,fusion_extratrees_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6471,0.3333,0.44
+weak_label_experiment,fusion_extratrees_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.7179,0.7778,0.7467
+weak_label_experiment,fusion_extratrees_oversample_default,omission,Omission,weak,0.3333,0.1,0.1538
+weak_label_experiment,fusion_extratrees_oversample_default,substitution,Substitution,weak,0.0,0.0,0.0
+weak_label_experiment,fusion_extratrees_oversample_default,long_pause,Long pause,weak,0.2,0.0769,0.1111
+weak_label_experiment,fusion_extratrees_oversample_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+weak_label_experiment,fusion_extratrees_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5091,1.0,0.6747
+weak_label_experiment,fusion_extratrees_oversample_tuned,r_error,R pronunciation error,pronunciation,0.46,0.9583,0.6216
+weak_label_experiment,fusion_extratrees_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5102,0.9615,0.6667
+weak_label_experiment,fusion_extratrees_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6792,0.973,0.8
+weak_label_experiment,fusion_extratrees_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6111,1.0,0.7586
+weak_label_experiment,fusion_extratrees_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6429,1.0,0.7826
+weak_label_experiment,fusion_extratrees_oversample_tuned,omission,Omission,weak,0.1852,1.0,0.3125
+weak_label_experiment,fusion_extratrees_oversample_tuned,substitution,Substitution,weak,0.2093,0.8182,0.3333
+weak_label_experiment,fusion_extratrees_oversample_tuned,long_pause,Long pause,weak,0.2821,0.8462,0.4231
+weak_label_experiment,fusion_extratrees_oversample_tuned,repetition,Repetition/self-correction,weak,0.25,0.25,0.25
+weak_label_experiment,scalar_only_logreg_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5152,0.6071,0.5574
+weak_label_experiment,scalar_only_logreg_oversample_default,r_error,R pronunciation error,pronunciation,0.3571,0.4167,0.3846
+weak_label_experiment,scalar_only_logreg_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4615,0.4615,0.4615
+weak_label_experiment,scalar_only_logreg_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.5926,0.4324,0.5
+weak_label_experiment,scalar_only_logreg_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6,0.5455,0.5714
+weak_label_experiment,scalar_only_logreg_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.5938,0.5278,0.5588
+weak_label_experiment,scalar_only_logreg_oversample_default,omission,Omission,weak,0.1667,0.4,0.2353
+weak_label_experiment,scalar_only_logreg_oversample_default,substitution,Substitution,weak,0.1818,0.1818,0.1818
+weak_label_experiment,scalar_only_logreg_oversample_default,long_pause,Long pause,weak,0.2581,0.6154,0.3636
+weak_label_experiment,scalar_only_logreg_oversample_default,repetition,Repetition/self-correction,weak,0.1429,0.25,0.1818
+weak_label_experiment,scalar_only_logreg_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,1.0,0.6667
+weak_label_experiment,scalar_only_logreg_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4889,0.9167,0.6377
+weak_label_experiment,scalar_only_logreg_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4815,1.0,0.65
+weak_label_experiment,scalar_only_logreg_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+weak_label_experiment,scalar_only_logreg_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.5926,0.9697,0.7356
+weak_label_experiment,scalar_only_logreg_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6604,0.9722,0.7865
+weak_label_experiment,scalar_only_logreg_oversample_tuned,omission,Omission,weak,0.1852,1.0,0.3125
+weak_label_experiment,scalar_only_logreg_oversample_tuned,substitution,Substitution,weak,0.1905,0.7273,0.3019
+weak_label_experiment,scalar_only_logreg_oversample_tuned,long_pause,Long pause,weak,0.26,1.0,0.4127
+weak_label_experiment,scalar_only_logreg_oversample_tuned,repetition,Repetition/self-correction,weak,0.1818,0.25,0.2105
+weak_label_experiment,scalar_only_linearsvc_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.3333,0.0357,0.0645
+weak_label_experiment,scalar_only_linearsvc_oversample_default,r_error,R pronunciation error,pronunciation,0.4167,0.2083,0.2778
+weak_label_experiment,scalar_only_linearsvc_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5455,0.6923,0.6102
+weak_label_experiment,scalar_only_linearsvc_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+weak_label_experiment,scalar_only_linearsvc_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.75,0.2727,0.4
+weak_label_experiment,scalar_only_linearsvc_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.6,0.5,0.5455
+weak_label_experiment,scalar_only_linearsvc_oversample_default,omission,Omission,weak,0.0,0.0,0.0
+weak_label_experiment,scalar_only_linearsvc_oversample_default,substitution,Substitution,weak,0.0,0.0,0.0
+weak_label_experiment,scalar_only_linearsvc_oversample_default,long_pause,Long pause,weak,1.0,0.0769,0.1429
+weak_label_experiment,scalar_only_linearsvc_oversample_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,1.0,0.6667
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4884,0.875,0.6269
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5116,0.8462,0.6377
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.5893,1.0,0.7416
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6545,1.0,0.7912
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,omission,Omission,weak,0.1887,1.0,0.3175
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,substitution,Substitution,weak,0.2195,0.8182,0.3462
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,long_pause,Long pause,weak,0.2549,1.0,0.4062
+weak_label_experiment,scalar_only_linearsvc_oversample_tuned,repetition,Repetition/self-correction,weak,0.1667,0.25,0.2
+weak_label_experiment,scalar_only_rf_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.6,0.5357,0.566
+weak_label_experiment,scalar_only_rf_oversample_default,r_error,R pronunciation error,pronunciation,0.5882,0.4167,0.4878
+weak_label_experiment,scalar_only_rf_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5263,0.7692,0.625
+weak_label_experiment,scalar_only_rf_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.625,0.5405,0.5797
+weak_label_experiment,scalar_only_rf_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6875,0.3333,0.449
+weak_label_experiment,scalar_only_rf_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.6053,0.6389,0.6216
+weak_label_experiment,scalar_only_rf_oversample_default,omission,Omission,weak,0.2222,0.4,0.2857
+weak_label_experiment,scalar_only_rf_oversample_default,substitution,Substitution,weak,0.0,0.0,0.0
+weak_label_experiment,scalar_only_rf_oversample_default,long_pause,Long pause,weak,0.2727,0.2308,0.25
+weak_label_experiment,scalar_only_rf_oversample_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+weak_label_experiment,scalar_only_rf_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5192,0.9643,0.675
+weak_label_experiment,scalar_only_rf_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4364,1.0,0.6076
+weak_label_experiment,scalar_only_rf_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4643,1.0,0.6341
+weak_label_experiment,scalar_only_rf_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+weak_label_experiment,scalar_only_rf_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6154,0.9697,0.7529
+weak_label_experiment,scalar_only_rf_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6545,1.0,0.7912
+weak_label_experiment,scalar_only_rf_oversample_tuned,omission,Omission,weak,0.2195,0.9,0.3529
+weak_label_experiment,scalar_only_rf_oversample_tuned,substitution,Substitution,weak,0.16,0.3636,0.2222
+weak_label_experiment,scalar_only_rf_oversample_tuned,long_pause,Long pause,weak,0.2708,1.0,0.4262
+weak_label_experiment,scalar_only_rf_oversample_tuned,repetition,Repetition/self-correction,weak,0.1389,0.625,0.2273
+weak_label_experiment,scalar_only_extratrees_oversample_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5652,0.4643,0.5098
+weak_label_experiment,scalar_only_extratrees_oversample_default,r_error,R pronunciation error,pronunciation,0.5,0.4167,0.4545
+weak_label_experiment,scalar_only_extratrees_oversample_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4444,0.6154,0.5161
+weak_label_experiment,scalar_only_extratrees_oversample_default,mispronunciation,General mispronunciation,pronunciation,0.6,0.4054,0.4839
+weak_label_experiment,scalar_only_extratrees_oversample_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6923,0.2727,0.3913
+weak_label_experiment,scalar_only_extratrees_oversample_default,final_consonant_omission,Final consonant omission,pronunciation,0.6341,0.7222,0.6753
+weak_label_experiment,scalar_only_extratrees_oversample_default,omission,Omission,weak,0.1111,0.1,0.1053
+weak_label_experiment,scalar_only_extratrees_oversample_default,substitution,Substitution,weak,0.0,0.0,0.0
+weak_label_experiment,scalar_only_extratrees_oversample_default,long_pause,Long pause,weak,0.2143,0.2308,0.2222
+weak_label_experiment,scalar_only_extratrees_oversample_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5306,0.9286,0.6753
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,r_error,R pronunciation error,pronunciation,0.4528,1.0,0.6234
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4643,1.0,0.6341
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6444,0.8788,0.7436
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6863,0.9722,0.8046
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,omission,Omission,weak,0.2093,0.9,0.3396
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,substitution,Substitution,weak,0.2609,0.5455,0.3529
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,long_pause,Long pause,weak,0.2653,1.0,0.4194
+weak_label_experiment,scalar_only_extratrees_oversample_tuned,repetition,Repetition/self-correction,weak,0.1429,0.375,0.2069
+selective_fusion,embedding_only_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5517,0.5714,0.5614
+selective_fusion,embedding_only_default,r_error,R pronunciation error,pronunciation,0.4348,0.4167,0.4255
+selective_fusion,embedding_only_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5625,0.6923,0.6207
+selective_fusion,embedding_only_default,mispronunciation,General mispronunciation,pronunciation,0.64,0.4324,0.5161
+selective_fusion,embedding_only_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6207,0.5455,0.5806
+selective_fusion,embedding_only_default,final_consonant_omission,Final consonant omission,pronunciation,0.6923,0.5,0.5806
+selective_fusion,embedding_only_default,omission,Omission,weak,0.1667,0.4,0.2353
+selective_fusion,embedding_only_default,substitution,Substitution,weak,0.3043,0.6364,0.4118
+selective_fusion,embedding_only_default,long_pause,Long pause,weak,0.3043,0.5385,0.3889
+selective_fusion,embedding_only_default,repetition,Repetition/self-correction,weak,0.2222,0.75,0.3429
+selective_fusion,embedding_only_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5192,0.9643,0.675
+selective_fusion,embedding_only_tuned,r_error,R pronunciation error,pronunciation,0.4783,0.9167,0.6286
+selective_fusion,embedding_only_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5208,0.9615,0.6757
+selective_fusion,embedding_only_tuned,mispronunciation,General mispronunciation,pronunciation,0.6596,0.8378,0.7381
+selective_fusion,embedding_only_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6275,0.9697,0.7619
+selective_fusion,embedding_only_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.6604,0.9722,0.7865
+selective_fusion,embedding_only_tuned,omission,Omission,weak,0.3333,0.4,0.3636
+selective_fusion,embedding_only_tuned,substitution,Substitution,weak,0.3529,0.5455,0.4286
+selective_fusion,embedding_only_tuned,long_pause,Long pause,weak,0.2927,0.9231,0.4444
+selective_fusion,embedding_only_tuned,repetition,Repetition/self-correction,weak,0.2222,0.75,0.3429
+selective_fusion,full_fusion_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,0.4643,0.4815
+selective_fusion,full_fusion_default,r_error,R pronunciation error,pronunciation,0.5,0.5,0.5
+selective_fusion,full_fusion_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5517,0.6154,0.5818
+selective_fusion,full_fusion_default,mispronunciation,General mispronunciation,pronunciation,0.56,0.3784,0.4516
+selective_fusion,full_fusion_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.5806,0.5455,0.5625
+selective_fusion,full_fusion_default,final_consonant_omission,Final consonant omission,pronunciation,0.6667,0.4444,0.5333
+selective_fusion,full_fusion_default,omission,Omission,weak,0.16,0.4,0.2286
+selective_fusion,full_fusion_default,substitution,Substitution,weak,0.2143,0.2727,0.24
+selective_fusion,full_fusion_default,long_pause,Long pause,weak,0.2381,0.3846,0.2941
+selective_fusion,full_fusion_default,repetition,Repetition/self-correction,weak,0.0,0.0,0.0
+selective_fusion,full_fusion_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5,0.8929,0.641
+selective_fusion,full_fusion_tuned,r_error,R pronunciation error,pronunciation,0.4865,0.75,0.5902
+selective_fusion,full_fusion_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5,0.8462,0.6286
+selective_fusion,full_fusion_tuned,mispronunciation,General mispronunciation,pronunciation,0.65,0.7027,0.6753
+selective_fusion,full_fusion_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6444,0.8788,0.7436
+selective_fusion,full_fusion_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.75,0.8333,0.7895
+selective_fusion,full_fusion_tuned,omission,Omission,weak,0.2727,0.3,0.2857
+selective_fusion,full_fusion_tuned,substitution,Substitution,weak,0.2727,0.5455,0.3636
+selective_fusion,full_fusion_tuned,long_pause,Long pause,weak,0.2632,0.7692,0.3922
+selective_fusion,full_fusion_tuned,repetition,Repetition/self-correction,weak,0.2,0.25,0.2222
+selective_fusion,selective_fusion_default,nasal_vowel_error,Nasal vowel error,pronunciation,0.5625,0.3214,0.4091
+selective_fusion,selective_fusion_default,r_error,R pronunciation error,pronunciation,0.75,0.375,0.5
+selective_fusion,selective_fusion_default,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5135,0.7308,0.6032
+selective_fusion,selective_fusion_default,mispronunciation,General mispronunciation,pronunciation,0.6053,0.6216,0.6133
+selective_fusion,selective_fusion_default,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6667,0.303,0.4167
+selective_fusion,selective_fusion_default,final_consonant_omission,Final consonant omission,pronunciation,0.6944,0.6944,0.6944
+selective_fusion,selective_fusion_default,omission,Omission,weak,0.2105,0.4,0.2759
+selective_fusion,selective_fusion_default,substitution,Substitution,weak,0.25,0.4545,0.3226
+selective_fusion,selective_fusion_default,long_pause,Long pause,weak,0.2609,0.4615,0.3333
+selective_fusion,selective_fusion_default,repetition,Repetition/self-correction,weak,0.25,0.625,0.3571
+selective_fusion,selective_fusion_tuned,nasal_vowel_error,Nasal vowel error,pronunciation,0.5306,0.9286,0.6753
+selective_fusion,selective_fusion_tuned,r_error,R pronunciation error,pronunciation,0.4694,0.9583,0.6301
+selective_fusion,selective_fusion_tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4815,1.0,0.65
+selective_fusion,selective_fusion_tuned,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+selective_fusion,selective_fusion_tuned,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6591,0.8788,0.7532
+selective_fusion,selective_fusion_tuned,final_consonant_omission,Final consonant omission,pronunciation,0.7083,0.9444,0.8095
+selective_fusion,selective_fusion_tuned,omission,Omission,weak,0.2857,0.4,0.3333
+selective_fusion,selective_fusion_tuned,substitution,Substitution,weak,0.6667,0.3636,0.4706
+selective_fusion,selective_fusion_tuned,long_pause,Long pause,weak,0.3333,0.9231,0.4898
+selective_fusion,selective_fusion_tuned,repetition,Repetition/self-correction,weak,0.2857,0.75,0.4138

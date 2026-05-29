@@ -1,0 +1,4 @@
+﻿score_dimension,mean,std,min,median,max
+accuracy_score,2.79,1.1929,0,3.0,5
+fluency_order_score,2.97,1.1773,0,3.0,5
+smoothness_score,3.47,1.2151,0,4.0,5

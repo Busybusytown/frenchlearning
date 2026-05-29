@@ -1,0 +1,11 @@
+﻿,nasal_vowel_error,r_error,devoicing_of_voiced_consonants,mispronunciation,liaison_enchainement_error,final_consonant_omission,omission,substitution,long_pause,repetition
+nasal_vowel_error,89,27,46,49,56,58,28,9,27,15
+r_error,27,76,34,46,35,49,25,12,18,7
+devoicing_of_voiced_consonants,46,34,104,51,58,66,34,9,32,11
+mispronunciation,49,46,51,112,51,72,39,21,28,19
+liaison_enchainement_error,56,35,58,51,91,51,19,9,32,12
+final_consonant_omission,58,49,66,72,51,114,27,8,39,11
+omission,28,25,34,39,19,27,55,10,13,11
+substitution,9,12,9,21,9,8,10,25,1,5
+long_pause,27,18,32,28,32,39,13,1,51,1
+repetition,15,7,11,19,12,11,11,5,1,24
