@@ -9,6 +9,7 @@
 Generated outputs:
 
 - `origin_data/`: CSV files designed for Origin plotting.
+- `origin_plot_examples/`: Python-rendered reference plots for Origin reproduction.
 - `python_figures/`: matrix heatmaps generated directly with Python.
 
 Major figure families:
