@@ -1,0 +1,4 @@
+﻿task,score_dimension,score_dimension_display,setting,model,classifier,qwk,mae,rmse,within_one_grade_accuracy,exact_grade_accuracy,accuracy,macro_f1,sample_count
+score_grading,accuracy_score,Accuracy,regression,et_reg,regressor,0.2827,0.8903,1.2119,0.8214,0.3929,,,56
+score_grading,fluency_order_score,Fluency/order,regression,et_reg,regressor,0.2415,0.943,1.2784,0.8571,0.3036,,,56
+score_grading,smoothness_score,Smoothness,regression,ridge,regressor,0.304,0.8701,1.2667,0.875,0.4643,,,56

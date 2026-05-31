@@ -1,0 +1,7 @@
+﻿classifier,implemented_in_code,used_for_error_classification,used_for_score_classification,script_evidence,note
+Logistic Regression,yes,yes,yes,train_error_baselines.py; train_wav2vec_baseline.py; train_selective_fusion.py; train_score_baselines.py,Main linear baseline and strongest single-classifier wav2vec baseline.
+Random Forest,yes,yes,yes,train_error_baselines.py; train_selective_fusion.py; train_score_baselines.py,Tree ensemble baseline; used for pronunciation labels in Selective Fusion.
+ExtraTrees,yes,yes,no,train_error_baselines.py; train_score_baselines.py uses ExtraTreesRegressor for regression,Tree ensemble with randomized splits; available in weak-label experiments.
+LinearSVC,yes,yes,no,weak_label_experiment_report.txt; weak-label experiment outputs,Linear support vector classifier appears in weak-label comparison results.
+XGBoost,no,no,no,No xgboost import or report output found,"Can be added as a future experiment, but no current result should be plotted as if it had been run."
+LightGBM / CatBoost,no,no,no,No lightgbm/catboost import or report output found,Not included in the current codebase or experimental reports.

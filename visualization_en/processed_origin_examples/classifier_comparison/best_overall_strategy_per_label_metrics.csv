@@ -1,0 +1,11 @@
+﻿report_source,method,feature_set,classifier,classifier_family,setting,label,label_display,label_group,precision,recall,f1
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,nasal_vowel_error,Nasal vowel error,pronunciation,0.5306,0.9286,0.6753
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,r_error,R pronunciation error,pronunciation,0.4694,0.9583,0.6301
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.4815,1.0,0.65
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,mispronunciation,General mispronunciation,pronunciation,0.6607,1.0,0.7957
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6591,0.8788,0.7532
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,final_consonant_omission,Final consonant omission,pronunciation,0.7083,0.9444,0.8095
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,omission,Omission,weak,0.2857,0.4,0.3333
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,substitution,Substitution,weak,0.6667,0.3636,0.4706
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,long_pause,Long pause,weak,0.3333,0.9231,0.4898
+selective_fusion,selective_fusion_tuned,label-specific selective fusion,Hybrid: Random Forest + Logistic Regression,Hybrid Selective Fusion,tuned_threshold,repetition,Repetition/self-correction,weak,0.2857,0.75,0.4138

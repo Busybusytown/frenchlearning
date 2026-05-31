@@ -74,6 +74,23 @@ SCORES = ["accuracy_score", "fluency_order_score", "smoothness_score"]
 WEAK_LABELS = ["omission", "substitution", "long_pause", "repetition"]
 FIGURE_SCALE = 4
 EXPORT_DPI = 1200
+SCORE_DISPLAY = {
+    "accuracy_score": "Accuracy",
+    "fluency_order_score": "Fluency/order",
+    "smoothness_score": "Smoothness",
+}
+LABEL_SHORT_DISPLAY = {
+    "nasal_vowel_error": "Nasal vowel",
+    "r_error": "R error",
+    "devoicing_of_voiced_consonants": "Devoicing",
+    "mispronunciation": "Mispron.",
+    "liaison_enchainement_error": "Liaison/ench.",
+    "final_consonant_omission": "Final cons.",
+    "omission": "Omission",
+    "substitution": "Substitution",
+    "long_pause": "Long pause",
+    "repetition": "Repetition",
+}
 
 
 def ensure_dirs() -> None:
@@ -976,24 +993,101 @@ def blue_red(value: float, min_value: float, max_value: float) -> tuple[int, int
     else:
         ratio = (value - min_value) / (max_value - min_value)
     ratio = max(0.0, min(1.0, ratio))
-    low = (242, 246, 252)
-    high = (28, 95, 165)
+    low = (247, 249, 252)
+    high = (34, 99, 160)
     return tuple(int(low[i] + ratio * (high[i] - low[i])) for i in range(3))
 
 
-def default_font(size: int) -> ImageFont.ImageFont:
+def diverging_blue_red(value: float, max_abs: float) -> tuple[int, int, int]:
+    if max_abs <= 0:
+        return (248, 248, 248)
+    ratio = max(-1.0, min(1.0, value / max_abs))
+    neutral = (248, 248, 248)
+    negative = (178, 84, 74)
+    positive = (45, 105, 166)
+    target = positive if ratio >= 0 else negative
+    amount = abs(ratio)
+    return tuple(int(neutral[i] + amount * (target[i] - neutral[i])) for i in range(3))
+
+
+def default_font(size: int, bold: bool = False) -> ImageFont.ImageFont:
     candidates = [
-        "C:/Windows/Fonts/times.ttf",
-        "C:/Windows/Fonts/timesbd.ttf",
+        "C:/Windows/Fonts/timesbd.ttf" if bold else "C:/Windows/Fonts/times.ttf",
+        "C:/Windows/Fonts/arialbd.ttf" if bold else "C:/Windows/Fonts/arial.ttf",
+        "C:/Windows/Fonts/calibrib.ttf" if bold else "C:/Windows/Fonts/calibri.ttf",
+        "C:/Windows/Fonts/segoeuib.ttf" if bold else "C:/Windows/Fonts/segoeui.ttf",
         "C:/Windows/Fonts/timesi.ttf",
-        "C:/Windows/Fonts/arial.ttf",
-        "C:/Windows/Fonts/calibri.ttf",
-        "C:/Windows/Fonts/segoeui.ttf",
     ]
     for candidate in candidates:
         if Path(candidate).exists():
             return ImageFont.truetype(candidate, size=size)
     return ImageFont.load_default()
+
+
+def heatmap_label(label: str) -> str:
+    if label in LABEL_DISPLAY:
+        return LABEL_DISPLAY[label]
+    if label in SCORE_DISPLAY:
+        return SCORE_DISPLAY[label]
+    feature_tokens = {
+        "ref": "reference",
+        "hyp": "hypothesis",
+        "wer": "WER",
+        "cer": "CER",
+        "rms": "RMS",
+        "sec": "s",
+    }
+    return " ".join(feature_tokens.get(token, token) for token in label.split("_"))
+
+
+def heatmap_short_label(label: str) -> str:
+    if label in LABEL_SHORT_DISPLAY:
+        return LABEL_SHORT_DISPLAY[label]
+    return heatmap_label(label)
+
+
+def draw_centered_text(
+    draw: ImageDraw.ImageDraw,
+    box: tuple[int, int, int, int],
+    text: str,
+    font: ImageFont.ImageFont,
+    fill: tuple[int, int, int] | str,
+) -> None:
+    bbox = draw.textbbox((0, 0), text, font=font)
+    x0, y0, x1, y1 = box
+    tx = x0 + ((x1 - x0) - (bbox[2] - bbox[0])) / 2
+    ty = y0 + ((y1 - y0) - (bbox[3] - bbox[1])) / 2
+    draw.text((tx, ty), text, fill=fill, font=font)
+
+
+def draw_colorbar(
+    draw: ImageDraw.ImageDraw,
+    x: int,
+    y: int,
+    height: int,
+    min_value: float,
+    max_value: float,
+    font: ImageFont.ImageFont,
+    diverging: bool = False,
+) -> None:
+    width = 20 * FIGURE_SCALE
+    for offset in range(height):
+        ratio = offset / max(height - 1, 1)
+        value = max_value - ratio * (max_value - min_value)
+        color = diverging_blue_red(value, max(abs(min_value), abs(max_value))) if diverging else blue_red(value, min_value, max_value)
+        draw.line((x, y + offset, x + width, y + offset), fill=color, width=1)
+    draw.rectangle((x, y, x + width, y + height), outline=(35, 35, 35), width=1 * FIGURE_SCALE)
+    draw.text((x + width + 8 * FIGURE_SCALE, y - 4 * FIGURE_SCALE), f"{max_value:.2f}", fill=(35, 35, 35), font=font)
+    draw.text((x + width + 8 * FIGURE_SCALE, y + height - 14 * FIGURE_SCALE), f"{min_value:.2f}", fill=(35, 35, 35), font=font)
+    if diverging and min_value < 0 < max_value:
+        zero_y = y + int((max_value / (max_value - min_value)) * height)
+        draw.line((x, zero_y, x + width, zero_y), fill=(35, 35, 35), width=1 * FIGURE_SCALE)
+        draw.text((x + width + 8 * FIGURE_SCALE, zero_y - 7 * FIGURE_SCALE), "0.00", fill=(35, 35, 35), font=font)
+
+
+def save_sci_image(image: Image.Image, output_path: Path) -> None:
+    image.save(output_path, dpi=(EXPORT_DPI, EXPORT_DPI))
+    image.save(output_path.with_suffix(".pdf"), resolution=EXPORT_DPI)
 
 
 def draw_heatmap(
@@ -1006,16 +1100,16 @@ def draw_heatmap(
     cell_size *= FIGURE_SCALE
     labels = list(matrix.index)
     n = len(labels)
-    left = 250 * FIGURE_SCALE
-    top = 130 * FIGURE_SCALE
-    right = 40 * FIGURE_SCALE
-    bottom = 190 * FIGURE_SCALE
+    left = 270 * FIGURE_SCALE
+    top = 122 * FIGURE_SCALE
+    right = 118 * FIGURE_SCALE
+    bottom = 56 * FIGURE_SCALE
     width = left + n * cell_size + right
     height = top + n * cell_size + bottom
     image = Image.new("RGB", (width, height), "white")
     draw = ImageDraw.Draw(image)
-    title_font = default_font(24 * FIGURE_SCALE)
-    label_font = default_font(13 * FIGURE_SCALE)
+    title_font = default_font(22 * FIGURE_SCALE, bold=True)
+    label_font = default_font(15 * FIGURE_SCALE)
     value_font = default_font(13 * FIGURE_SCALE)
     small_font = default_font(11 * FIGURE_SCALE)
 
@@ -1024,13 +1118,14 @@ def draw_heatmap(
     min_value = float(finite_values.min()) if len(finite_values) else 0.0
     max_value = float(finite_values.max()) if len(finite_values) else 1.0
 
-    draw.text((left, 36 * FIGURE_SCALE), title, fill=(35, 35, 35), font=title_font)
+    title_bbox = draw.textbbox((0, 0), title, font=title_font)
+    draw.text((left + (n * cell_size - (title_bbox[2] - title_bbox[0])) / 2, 34 * FIGURE_SCALE), title, fill=(25, 25, 25), font=title_font)
     for i, label in enumerate(labels):
-        short = LABEL_DISPLAY.get(label, label)
-        y = top + i * cell_size + cell_size // 2 - 8 * FIGURE_SCALE
+        short = heatmap_label(label)
+        y = top + i * cell_size + cell_size // 2 - 7 * FIGURE_SCALE
         draw.text((24 * FIGURE_SCALE, y), short[:30], fill=(35, 35, 35), font=label_font)
-        x = left + i * cell_size + 8 * FIGURE_SCALE
-        draw.text((x, top - 58 * FIGURE_SCALE), short[:12], fill=(35, 35, 35), font=small_font)
+        x = left + i * cell_size + 6 * FIGURE_SCALE
+        draw.text((x, top - 38 * FIGURE_SCALE), heatmap_short_label(label), fill=(35, 35, 35), font=small_font)
 
     for row_idx, row_label in enumerate(labels):
         for col_idx, col_label in enumerate(labels):
@@ -1040,18 +1135,19 @@ def draw_heatmap(
             x1 = x0 + cell_size
             y1 = y0 + cell_size
             fill = blue_red(value, min_value, max_value)
-            draw.rectangle((x0, y0, x1, y1), fill=fill, outline=(220, 225, 232))
+            draw.rectangle((x0, y0, x1, y1), fill=fill, outline=(238, 240, 243), width=1 * FIGURE_SCALE)
             text = value_format.format(value)
-            bbox = draw.textbbox((0, 0), text, font=value_font)
-            tx = x0 + (cell_size - (bbox[2] - bbox[0])) / 2
-            ty = y0 + (cell_size - (bbox[3] - bbox[1])) / 2
             luminance = 0.2126 * fill[0] + 0.7152 * fill[1] + 0.0722 * fill[2]
             text_color = "white" if luminance < 120 else (35, 35, 35)
-            draw.text((tx, ty), text, fill=text_color, font=value_font)
+            draw_centered_text(draw, (x0, y0, x1, y1), text, value_font, text_color)
 
-    note = "Generated with Python because this matrix-style heatmap is less convenient to reproduce in Origin."
-    draw.text((left, height - 70 * FIGURE_SCALE), note, fill=(80, 80, 80), font=small_font)
-    image.save(output_path, dpi=(EXPORT_DPI, EXPORT_DPI))
+    draw.rectangle(
+        (left, top, left + n * cell_size, top + n * cell_size),
+        outline=(30, 30, 30),
+        width=2 * FIGURE_SCALE,
+    )
+    draw_colorbar(draw, left + n * cell_size + 28 * FIGURE_SCALE, top, n * cell_size, min_value, max_value, small_font)
+    save_sci_image(image, output_path)
 
 
 def draw_rect_heatmap(
@@ -1066,30 +1162,33 @@ def draw_rect_heatmap(
     cell_h *= FIGURE_SCALE
     row_labels = [str(x) for x in matrix.index]
     col_labels = [str(x) for x in matrix.columns]
-    left = 360 * FIGURE_SCALE
-    top = 120 * FIGURE_SCALE
-    right = 40 * FIGURE_SCALE
-    bottom = 90 * FIGURE_SCALE
+    left = 390 * FIGURE_SCALE
+    top = 116 * FIGURE_SCALE
+    right = 118 * FIGURE_SCALE
+    bottom = 44 * FIGURE_SCALE
     width = max(left + len(col_labels) * cell_w + right, 1040 * FIGURE_SCALE)
     height = top + len(row_labels) * cell_h + bottom
     image = Image.new("RGB", (width, height), "white")
     draw = ImageDraw.Draw(image)
-    title_font = default_font(24 * FIGURE_SCALE)
-    label_font = default_font(11 * FIGURE_SCALE)
-    value_font = default_font(10 * FIGURE_SCALE)
+    title_font = default_font(22 * FIGURE_SCALE, bold=True)
+    label_font = default_font(12 * FIGURE_SCALE)
+    value_font = default_font(11 * FIGURE_SCALE)
 
     values = matrix.to_numpy(dtype=float)
     finite_values = values[~pd.isna(values)]
     min_value = float(finite_values.min()) if len(finite_values) else 0.0
     max_value = float(finite_values.max()) if len(finite_values) else 1.0
+    is_diverging = min_value < 0 < max_value
 
-    draw.text((18 * FIGURE_SCALE, 36 * FIGURE_SCALE), title, fill=(35, 35, 35), font=title_font)
+    title_bbox = draw.textbbox((0, 0), title, font=title_font)
+    heatmap_width = len(col_labels) * cell_w
+    draw.text((left + (heatmap_width - (title_bbox[2] - title_bbox[0])) / 2, 34 * FIGURE_SCALE), title, fill=(25, 25, 25), font=title_font)
     for col_idx, label in enumerate(col_labels):
         x = left + col_idx * cell_w + 4 * FIGURE_SCALE
-        draw.text((x, top - 38 * FIGURE_SCALE), LABEL_DISPLAY.get(label, label)[:13], fill=(35, 35, 35), font=label_font)
+        draw.text((x, top - 34 * FIGURE_SCALE), heatmap_label(label)[:18], fill=(35, 35, 35), font=label_font)
     for row_idx, label in enumerate(row_labels):
-        y = top + row_idx * cell_h + 8 * FIGURE_SCALE
-        draw.text((18 * FIGURE_SCALE, y), label[:48], fill=(35, 35, 35), font=label_font)
+        y = top + row_idx * cell_h + 7 * FIGURE_SCALE
+        draw.text((18 * FIGURE_SCALE, y), heatmap_label(label)[:54], fill=(35, 35, 35), font=label_font)
 
     for row_idx, row_label in enumerate(row_labels):
         for col_idx, col_label in enumerate(col_labels):
@@ -1098,17 +1197,31 @@ def draw_rect_heatmap(
             y0 = top + row_idx * cell_h
             x1 = x0 + cell_w
             y1 = y0 + cell_h
-            fill = blue_red(value, min_value, max_value)
-            draw.rectangle((x0, y0, x1, y1), fill=fill, outline=(225, 230, 236))
+            fill = diverging_blue_red(value, max(abs(min_value), abs(max_value))) if is_diverging else blue_red(value, min_value, max_value)
+            draw.rectangle((x0, y0, x1, y1), fill=fill, outline=(238, 240, 243), width=1 * FIGURE_SCALE)
             text = value_format.format(value)
-            bbox = draw.textbbox((0, 0), text, font=value_font)
-            tx = x0 + (cell_w - (bbox[2] - bbox[0])) / 2
-            ty = y0 + (cell_h - (bbox[3] - bbox[1])) / 2
             luminance = 0.2126 * fill[0] + 0.7152 * fill[1] + 0.0722 * fill[2]
             text_color = "white" if luminance < 120 else (35, 35, 35)
-            draw.text((tx, ty), text, fill=text_color, font=value_font)
+            draw_centered_text(draw, (x0, y0, x1, y1), text, value_font, text_color)
 
-    image.save(output_path, dpi=(EXPORT_DPI, EXPORT_DPI))
+    draw.rectangle(
+        (left, top, left + len(col_labels) * cell_w, top + len(row_labels) * cell_h),
+        outline=(30, 30, 30),
+        width=2 * FIGURE_SCALE,
+    )
+    colorbar_min = -max(abs(min_value), abs(max_value)) if is_diverging else min_value
+    colorbar_max = max(abs(min_value), abs(max_value)) if is_diverging else max_value
+    draw_colorbar(
+        draw,
+        left + len(col_labels) * cell_w + 28 * FIGURE_SCALE,
+        top,
+        len(row_labels) * cell_h,
+        colorbar_min,
+        colorbar_max,
+        value_font,
+        diverging=is_diverging,
+    )
+    save_sci_image(image, output_path)
 
 
 def export_heatmap_source(matrix: pd.DataFrame, filename: str) -> None:

@@ -30,6 +30,7 @@ DATA_DIR = APP_DIR / "data"
 VOICE_DIR = DATA_DIR / "voice"
 TRAINING_DATASET = APP_DIR / "training_dataset.csv"
 OUTPUT_REPORT = APP_DIR / "selective_fusion_report.txt"
+OUTPUT_PREDICTIONS = APP_DIR / "selective_fusion_predictions.csv"
 HF_CACHE_DIR = Path.home() / ".cache" / "huggingface" / "hub" / "models--facebook--wav2vec2-large-xlsr-53-french" / "snapshots"
 LOCAL_MODEL_DIR = APP_DIR / "models" / "wav2vec2-large-xlsr-53-french-local"
 
@@ -381,6 +382,7 @@ def run_selective_fusion(
     emb: np.ndarray,
     scalar: np.ndarray,
     targeted: np.ndarray,
+    df: pd.DataFrame,
     y_train: pd.DataFrame,
     y_test: pd.DataFrame,
     train_idx: np.ndarray,
@@ -392,6 +394,7 @@ def run_selective_fusion(
 
     pred_default_dict: Dict[str, np.ndarray] = {}
     pred_tuned_dict: Dict[str, np.ndarray] = {}
+    prob_dict: Dict[str, np.ndarray] = {}
     thresholds: Dict[str, float] = {}
 
     for label in PRON_LABELS:
@@ -402,6 +405,7 @@ def run_selective_fusion(
         threshold = find_best_threshold(y_te, prob)
         pred_default_dict[label] = pred_default
         pred_tuned_dict[label] = (prob >= threshold).astype(int)
+        prob_dict[label] = prob
         thresholds[label] = threshold
 
     for label in CONTENT_LABELS:
@@ -413,6 +417,7 @@ def run_selective_fusion(
         threshold = find_best_threshold(y_te, prob)
         pred_default_dict[label] = pred_default
         pred_tuned_dict[label] = (prob >= threshold).astype(int)
+        prob_dict[label] = prob
         thresholds[label] = threshold
 
     for label in FLUENCY_LABELS:
@@ -424,6 +429,7 @@ def run_selective_fusion(
         threshold = find_best_threshold(y_te, prob)
         pred_default_dict[label] = pred_default
         pred_tuned_dict[label] = (prob >= threshold).astype(int)
+        prob_dict[label] = prob
         thresholds[label] = threshold
 
     pred_default_all = np.column_stack([pred_default_dict[label] for label in LABEL_COLS])
@@ -435,6 +441,27 @@ def run_selective_fusion(
     ordered_thresholds = [thresholds[label] for label in LABEL_COLS]
     lines.append(f"selective_fusion_thresholds={ordered_thresholds}")
     lines.extend(summarize_result("selective_fusion_tuned", y_true, pred_tuned_all))
+
+    prediction_rows = []
+    test_meta = df.iloc[test_idx].reset_index(drop=True)
+    for row_idx, meta in test_meta.iterrows():
+        row = {
+            "audio_path": meta["audio_path"],
+            "speaker_id": meta["speaker_id"],
+            "feature_type": "label_specific_selective_fusion",
+            "classifier": "rf_for_pronunciation_logreg_for_content_fluency",
+            "setting": "tuned",
+            "true_error_count": int(y_true[row_idx].sum()),
+            "pred_error_count": int(pred_tuned_all[row_idx].sum()),
+            "exact_labelset_match": int(np.array_equal(y_true[row_idx], pred_tuned_all[row_idx])),
+            "label_hamming_loss": float(np.not_equal(y_true[row_idx], pred_tuned_all[row_idx]).mean()),
+        }
+        for label_idx, label in enumerate(LABEL_COLS):
+            row[f"true_{label}"] = int(y_true[row_idx, label_idx])
+            row[f"pred_{label}"] = int(pred_tuned_all[row_idx, label_idx])
+            row[f"prob_{label}"] = float(prob_dict[label][row_idx])
+        prediction_rows.append(row)
+    pd.DataFrame(prediction_rows).to_csv(OUTPUT_PREDICTIONS, index=False, encoding="utf-8-sig")
 
     macro = f1_score(y_true, pred_tuned_all, average="macro", zero_division=0)
     weak_avg = np.mean([f1_score(y_true[:, LABEL_COLS.index(lbl)], pred_tuned_all[:, LABEL_COLS.index(lbl)], zero_division=0) for lbl in WEAK_LABELS])
@@ -484,6 +511,7 @@ def main() -> None:
         emb,
         scalar,
         targeted,
+        df,
         y_train,
         y_test,
         train_idx,
@@ -499,6 +527,7 @@ def main() -> None:
     OUTPUT_REPORT.write_text("\n".join(lines), encoding="utf-8")
     print("\n".join(lines))
     print(f"\nsaved report -> {OUTPUT_REPORT}")
+    print(f"saved predictions -> {OUTPUT_PREDICTIONS}")
 
 
 if __name__ == "__main__":

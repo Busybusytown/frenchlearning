@@ -1,0 +1,11 @@
+﻿report_source,method,feature_set,classifier,classifier_family,setting,label,label_display,label_group,precision,recall,f1
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,nasal_vowel_error,Nasal vowel error,pronunciation,0.5192,0.9643,0.675
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,r_error,R pronunciation error,pronunciation,0.4783,0.9167,0.6286
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,devoicing_of_voiced_consonants,Voiced consonant devoicing,pronunciation,0.5208,0.9615,0.6757
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,mispronunciation,General mispronunciation,pronunciation,0.6596,0.8378,0.7381
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,liaison_enchainement_error,Liaison/enchainement error,pronunciation,0.6275,0.9697,0.7619
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,final_consonant_omission,Final consonant omission,pronunciation,0.6604,0.9722,0.7865
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,omission,Omission,weak,0.3333,0.4,0.3636
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,substitution,Substitution,weak,0.375,0.5455,0.4444
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,long_pause,Long pause,weak,0.2927,0.9231,0.4444
+wav2vec_baseline,embedding_only_tuned,embedding_only,Logistic Regression,Logistic Regression,tuned_threshold,repetition,Repetition/self-correction,weak,0.2609,0.75,0.3871

@@ -1,0 +1,7 @@
+﻿task,score_dimension,score_dimension_display,setting,model,classifier,accuracy,macro_f1,qwk
+score_grading,accuracy_score,Accuracy,classification,logreg_cls,Logistic Regression,0.375,0.2814,0.1792
+score_grading,accuracy_score,Accuracy,classification,rf_cls,Random Forest,0.3214,0.1675,0.1623
+score_grading,fluency_order_score,Fluency/order,classification,logreg_cls,Logistic Regression,0.2679,0.1503,0.1212
+score_grading,fluency_order_score,Fluency/order,classification,rf_cls,Random Forest,0.3571,0.1179,0.1492
+score_grading,smoothness_score,Smoothness,classification,logreg_cls,Logistic Regression,0.3214,0.2088,0.1302
+score_grading,smoothness_score,Smoothness,classification,rf_cls,Random Forest,0.2857,0.1394,0.1673

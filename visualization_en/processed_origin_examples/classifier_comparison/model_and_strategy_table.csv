@@ -1,0 +1,11 @@
+模块,阶段/方案,特征输入,模型/分类器,训练与优化策略,输出,当前作用,结果概况
+任务划分,错误诊断任务,文本对齐特征、声学特征、wav2vec2 embedding,多标签分类器,说话人分组划分；类别权重；过采样；阈值调优,10 个 0/1 错误标签,识别朗读错误类型,使用 Precision/Recall/F1、Macro-F1、Micro-F1 评价
+任务划分,三维评分任务,文本对齐特征、声学特征、wav2vec2 embedding,评分等级分类模型,说话人分组划分；0-5 分等级分类；可补充回归转等级对比,accuracy、fluency_order、smoothness 三个评分等级,预测朗读质量等级,本质上是等级分类/有序分类任务
+错误诊断,传统特征基线,文本对齐、语速、能量、频谱、MFCC、停顿 proxy,Logistic Regression、Random Forest、ExtraTrees,One-vs-Rest 多标签分类；类别权重平衡,10 类错误标签,传统机器学习基线,最优 Logistic Regression Macro-F1 约 0.4215
+错误诊断,wav2vec2 embedding 基线,wav2vec2 embedding PCA 32维,Logistic Regression,One-vs-Rest；类别权重；阈值调优,10 类错误标签,验证深度语音表征作用,tuned 后 Macro-F1 约 0.5905
+错误诊断,弱标签专项实验,embedding 或融合特征,Logistic Regression、LinearSVC、Random Forest、ExtraTrees,过采样；阈值调优；关注弱标签,10 类错误标签及 4 个弱标签,提升 omission/substitution/long_pause/repetition,最佳弱标签平均 F1 约 0.4118
+错误诊断,Selective Fusion 最终方案,按标签类型选择 embedding、scalar、文本对齐、停顿时序特征,Hybrid: Random Forest + Logistic Regression,按标签分别建模；弱标签过采样；逐标签阈值调优,10 类错误标签,当前最佳错误诊断策略,Macro-F1 0.6021；Micro-F1 0.6667；弱标签平均 F1 0.4269
+评分分类,评分等级分类基线,传统特征 + embedding,Logistic Regression、Random Forest 等分类器,将 0-5 分视为 6 个离散等级,三个评分维度等级,评分任务的主定义,用 Accuracy、Macro-F1、QWK 等指标评价
+评分分类,评分等级误差分析,传统特征 + embedding,分类器或回归器输出后四舍五入,比较预测等级与人工等级差异,预测等级、等级偏差,辅助说明模型是否接近人工评分,可报告 MAE、within-one accuracy 等指标
+评分分类,回归转等级对比实验,embedding、文本对齐、声学、停顿等组合特征,Ridge、SVR、Random Forest Regressor、ExtraTrees Regressor、HistGradientBoosting Regressor,连续值预测后裁剪/四舍五入回等级,三个评分维度的连续值及转换等级,作为等级分类任务的对比路线,用于说明连续建模对有序评分等级的辅助价值
+整体策略,教学辅助诊断输出,错误标签预测 + 三维评分等级预测,Selective Fusion + 评分等级分类模型,分别建模后组合输出,评分等级、错误类型、风险提示,服务教师辅助诊断,不是完全替代教师的自动评分器

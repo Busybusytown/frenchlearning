@@ -1,0 +1,11 @@
+﻿prediction_source,feature_type,classifier,setting,label,label_display,true_positive_count,false_positive_count,false_negative_count,true_count,pred_count
+weak_label_predictions,embedding_only,rf,tuned,nasal_vowel_error,Nasal vowel error,28,26,0,28,54
+weak_label_predictions,embedding_only,rf,tuned,r_error,R pronunciation error,23,28,1,24,51
+weak_label_predictions,embedding_only,rf,tuned,devoicing_of_voiced_consonants,Voiced consonant devoicing,23,18,3,26,41
+weak_label_predictions,embedding_only,rf,tuned,mispronunciation,General mispronunciation,37,18,0,37,55
+weak_label_predictions,embedding_only,rf,tuned,liaison_enchainement_error,Liaison/enchainement error,32,20,1,33,52
+weak_label_predictions,embedding_only,rf,tuned,final_consonant_omission,Final consonant omission,35,17,1,36,52
+weak_label_predictions,embedding_only,rf,tuned,omission,Omission,9,36,1,10,45
+weak_label_predictions,embedding_only,rf,tuned,substitution,Substitution,4,8,7,11,12
+weak_label_predictions,embedding_only,rf,tuned,long_pause,Long pause,12,29,1,13,41
+weak_label_predictions,embedding_only,rf,tuned,repetition,Repetition/self-correction,6,13,2,8,19
